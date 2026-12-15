@@ -1,0 +1,645 @@
+{
+  "schema": 1,
+  "sources": {
+    "leave": "https://www.silla.ac.kr/ko/index.php?pCode=colregister01",
+    "registration": "https://www.silla.ac.kr/ko/index.php?pCode=class0201",
+    "graduation": "https://www.silla.ac.kr/ko/index.php?pCode=colregister05",
+    "cyber": "https://www.silla.ac.kr/ko/index.php?pCode=class0204",
+    "medical": "https://www.silla.ac.kr/ko/index.php?pCode=medicalspt",
+    "student": "https://www.silla.ac.kr/ko/index.php?pCode=stuidenticard",
+    "certificate": "https://www.silla.ac.kr/ko/index.php?pCode=certificate",
+    "access": "https://www.silla.ac.kr/ko/index.php?pCode=disabledstu",
+    "tuition": "https://web.silla.ac.kr/archi/index.php?idx=6037&mode=view&pCode=SUB5000001",
+    "tuition2022": "https://ipsi.silla.ac.kr/ipsi/index.php?idx=1353&mode=view&pCode=inotice",
+    "scholarship": "https://www.silla.ac.kr/ko/index.php?pCode=scholarship021",
+    "refund": "https://www.silla.ac.kr/ko/index.php?pCode=registration02",
+    "proof": "https://www.silla.ac.kr/ko/index.php?pCode=registration03",
+    "library": "https://www.silla.ac.kr/ko/index.php?pCode=library1",
+    "dining": "https://dorm.silla.ac.kr/loadPage.do?jspPage=%2FPORTAL%2FSTUD%2FB%2FA%2FSSBA030&menuId=00094",
+    "rent": "https://www.silla.ac.kr/ko/index.php?pCode=fcappguide",
+    "sports": "https://www.silla.ac.kr/ko/index.php?pCode=facilities3",
+    "shop": "https://www.silla.ac.kr/ko/index.php?pCode=otherfact",
+    "campus": "https://www.silla.ac.kr/ko/index.php?pCode=campusmap",
+    "office": "https://www.silla.ac.kr/ko/index.php?pCode=office365",
+    "software": "https://www.silla.ac.kr/ko/index.php?pCode=schsoftware",
+    "wifi": "https://www.silla.ac.kr/ko/index.php?pCode=schwifi",
+    "teaching": "https://www.silla.ac.kr/ko/index.php?idx=380&pCode=headquarters&sidx=389",
+    "career": "https://www.silla.ac.kr/ko/index.php?idx=381&pCode=headquarters&sidx=410",
+    "career_team": "https://www.silla.ac.kr/ko/index.php?idx=381&pCode=headquarters&sidx=387",
+    "incubator": "https://www.silla.ac.kr/ko/index.php?idx=80&pCode=affiliatedorgn",
+    "intern": "https://www.silla.ac.kr/ko/index.php?idx=98&pCode=affiliatedorgn",
+    "exchange": "https://global.silla.ac.kr/global/index.php?pCode=stdexchange02_02",
+    "global": "https://www.silla.ac.kr/ko/index.php?idx=14&pCode=headquarters&sidx=30",
+    "early": "https://ipsi.silla.ac.kr/ipsi/index.php?pCode=1692581907",
+    "transfer": "https://ipsi.silla.ac.kr/ipsi/index.php?pCode=1702348844",
+    "welfare_grad": "https://www.silla.ac.kr/ko/index.php?idx=107&pCode=linkgraduate",
+    "industry_grad": "https://www.silla.ac.kr/ko/index.php?idx=233&pCode=linkgraduate",
+    "education_grad": "https://www.silla.ac.kr/ko/index.php?idx=106&pCode=linkgraduate",
+    "departments": "https://www.silla.ac.kr/ko/index.php?pCode=univ2026",
+    "flight": "https://flightoperation.silla.ac.kr/flightoperatio/index.php?pCode=SUB1000001",
+    "physio": "https://web.silla.ac.kr/physio/index.php?pCode=SUB1000003",
+    "nursing": "https://nursing.silla.ac.kr/nursing/index.php?pCode=SUB2300004",
+    "cooperation": "https://www.silla.ac.kr/ko/index.php?pCode=cooperation",
+    "busan": "https://www.silla.ac.kr/ko/index.php?idx=58&pCode=affiliatedorgn",
+    "lib_org": "https://www.silla.ac.kr/ko/index.php?idx=35&pCode=appendage",
+    "it_org": "https://www.silla.ac.kr/ko/index.php?idx=36&pCode=appendage&sidx=104",
+    "board500": "https://www.silla.ac.kr/ko/index.php?idx=32525&mode=view&pCode=councilagenda",
+    "board499": "https://www.silla.ac.kr/ko/index.php?idx=32405&mode=view&pCode=councilagenda",
+    "board498": "https://www.silla.ac.kr/ko/index.php?idx=32248&mode=view&pCode=councilagenda",
+    "board497": "https://www.silla.ac.kr/ko/index.php?idx=32149&mode=view&pCode=councilagenda",
+    "calendar2025": "https://www.silla.ac.kr/ko/index.php?mode=list.year&pCode=sillacalendar&y=2025",
+    "calendar2026": "https://www.silla.ac.kr/ko/index.php?mode=list.year&pCode=sillacalendar&y=2026"
+  },
+  "scenarios": [
+    {
+      "id": "M01",
+      "area": "학사",
+      "anchor": "휴학",
+      "live": true,
+      "turns": [
+        {"question":"신라대에서 일반휴학을 신청하려면 어디에 접수부터 해?","answer":"신라넷에서 휴학을 신청해요.","values":["신라넷"],"facts":[{"source":"leave","terms":["신라넷 휴학 신청"]}]},
+        {"question":"그럼 휴학원을 뽑은 다음 누구한테 먼저 서명받아?","answer":"진로지도교수와 상담한 뒤 서명을 받습니다.","values":["진로지도교수"],"facts":[{"source":"leave","terms":["진로지도교수 상담 및 서명"]}],"scope":["휴학"]},
+        {"question":"군입대 때문에 휴학하면 어떤 증빙을 붙여?","answer":"입영통지서를 붙입니다.","values":["입영통지서"],"facts":[{"source":"leave","terms":["군입대휴학","입영통지서"]}]},
+        {"question":"신입생 첫 학기에도 그 사유면 예외야?","answer":"병역복무로 인한 휴학은 첫 학기 제한의 예외입니다.","values":["병역복무","예외"],"facts":[{"source":"leave","terms":["첫 학기에 휴학할 수 없다","병역복무"]}]}
+      ]
+    },
+    {
+      "id": "M02",
+      "area": "학사",
+      "anchor": "수강신청",
+      "live": false,
+      "turns": [
+        {"question":"일반적인 학기 수강신청 학점 범위가 어떻게 돼?","answer":"12학점 이상 19학점까지입니다.","values":["12학점","19학점"],"facts":[{"source":"registration","terms":["12학점 이상 19학점"]}]},
+        {"question":"직전 학기 평점이 4.0 이상이면 몇 학점까지야?","answer":"22학점까지입니다.","values":["22학점"],"facts":[{"source":"registration","terms":["4.0/4.5 이상","22학점"]}]},
+        {"question":"수강신청 전에 복학 승인을 받지 못하면 등록한 과목은 어떻게 돼?","answer":"개학일까지 복학하지 않으면 최종수강정정 기간 전에 내역이 삭제됩니다.","values":["삭제"],"facts":[{"source":"registration","terms":["개학일까지 복학하지 않은","모두 삭제"]}]},
+        {"question":"앞의 수강신청 기준에서 최종학기에 이미 졸업학점을 다 채웠으면 몇 과목은 들어야 해?","answer":"최소 한 과목을 신청해야 합니다.","values":["1과목"],"facts":[{"source":"registration","terms":["최소 1과목"]}],"scope":["수강신청"]}
+      ]
+    },
+    {
+      "id": "M03",
+      "area": "학사",
+      "anchor": "조기졸업",
+      "live": false,
+      "turns": [
+        {"question":"조기졸업 신청에 필요한 최종 평점평균은?","answer":"4.3 이상입니다.","values":["4.3"],"facts":[{"source":"graduation","terms":["최종 취득 총 평점평균 4.3"]}]},
+        {"question":"그러면 일반 학생은 최소 몇 학기 등록해야 해?","answer":"6학기 이상이에요.","values":["6학기"],"facts":[{"source":"graduation","terms":["6학기","조기졸업"]}],"scope":["조기졸업"]},
+        {"question":"건축학전공 5년제라면 그 등록 학기는 어떻게 달라져?","answer":"8학기 이상 등록해야 합니다.","values":["8학기"],"facts":[{"source":"graduation","terms":["건축학전공(5년제)는 8학기"]}]},
+        {"question":"앞에서 말한 조기졸업 신청서를 온라인으로 내면 돼?","answer":"학과장 확인 후 본인이 직접 학적팀에 제출합니다.","values":["학적팀"],"facts":[{"source":"graduation","terms":["오프라인 신청","본인이 직접 학적팀에 제출"]}],"scope":["조기졸업"]}
+      ]
+    },
+    {
+      "id": "M04",
+      "area": "학사",
+      "anchor": "학사일정",
+      "live": false,
+      "turns": [
+        {"question":"학교 학사일정에서 2026학년도 1학기 개강일은 언제였어?","answer":"2026년 3월 2일에 개강했습니다.","values":["3월 2일"],"facts":[{"source":"calendar2026","terms":["개강","일정: 2026-03-02"]}]},
+        {"question":"2025학년도 1학기 개강일과 비교해서 두 날짜를 알려줘.","answer":"2025년은 3월 3일, 2026년은 3월 2일입니다.","values":["3월 3일","3월 2일"],"facts":[{"source":"calendar2025","terms":["개강","일정: 2025-03-03"]},{"source":"calendar2026","terms":["개강","일정: 2026-03-02"]}]},
+        {"question":"다른 질문이야. 교내 의료지원실의 위치를 알려줘.","answer":"인문관 102호입니다.","values":["인문관","102호"],"facts":[{"source":"medical","terms":["인문관 102호"]}]},
+        {"question":"세 질문 전에 물어본 학사일정으로 돌아가서 이번에는 2026학년도 2학기 개강일이 언제인지 알려줘.","answer":"2026년 9월 1일입니다.","values":["9월 1일"],"facts":[{"source":"calendar2026","terms":["개강","일정: 2026-09-01"]}]}
+      ]
+    },
+    {
+      "id": "M05",
+      "area": "학생지원",
+      "anchor": "의료지원실",
+      "live": true,
+      "turns": [
+        {"question":"교내 의료지원실이 어디 있어?","answer":"인문관 102호예요.","values":["인문관","102호"],"facts":[{"source":"medical","terms":["인문관 102호"]}]},
+        {"question":"그곳은 학기 중 평일에 몇 시까지 열어?","answer":"오후 5시인 17:00까지예요.","values":["17:00"],"facts":[{"source":"medical","terms":["평일(학기중)","09:00~17:00"]}],"scope":["의료지원실"]},
+        {"question":"방학 중에 가면 운영시간이 바뀌어?","answer":"평일 10:00부터 15:00까지예요.","values":["10:00","15:00"],"facts":[{"source":"medical","terms":["평일(방학중)","10:00~15:00"]}]},
+        {"question":"운영시간 말고, 처음에 물어본 의료지원실에서 혈당도 재줘?","answer":"네, 혈당 측정을 합니다.","values":["혈당"],"facts":[{"source":"medical","terms":["비만도, 혈당 측정"]}]}
+      ]
+    },
+    {
+      "id": "M06",
+      "area": "학생지원",
+      "anchor": "학생증",
+      "live": false,
+      "turns": [
+        {"question":"신라대 학생증을 처음 발급받을 때 사진은 어디에 내?","answer":"학과사무실에 제출합니다.","values":["학과사무실"],"facts":[{"source":"student","terms":["사진 1매(3cmx4cm)를 학과사무실에 제출"]}]},
+        {"question":"잃어버려서 재발급이면 어떤 물건을 가지고 가야 해?","answer":"사진 한 매와 수수료, 신분증이 필요합니다.","values":["사진","수수료","신분증"],"facts":[{"source":"student","terms":["수수료, 신분증을 지참하여 학생팀에 접수"]}]},
+        {"question":"그 학생증으로 도서관 열람실 좌석을 받을 수도 있어?","answer":"1층 열람실 좌석배정시스템에 쓸 수 있어요.","values":["좌석배정"],"facts":[{"source":"student","terms":["도서관 1층 열람실","좌석배정시스템"]}],"scope":["학생증"]},
+        {"question":"재발급 말고 다른 사람한테 학생증을 빌려줄 수 있어?","answer":"다른 사람에게 학생증을 대여할 수 없습니다.","values":["대여","없"],"facts":[{"source":"student","terms":["학생증은 타인에게 대여할 수 없으며"]}]}
+      ]
+    },
+    {
+      "id": "M07",
+      "area": "학생지원",
+      "anchor": "증명서",
+      "live": false,
+      "turns": [
+        {"question":"인터넷 제증명 발급은 하루 몇 시간 이용할 수 있어?","answer":"24시간 이용할 수 있습니다.","values":["24시간"],"facts":[{"source":"certificate","terms":["인터넷 제증명","24시간"]}]},
+        {"question":"직접 자동발급기를 쓰면 재학생 1매가 얼마야?","answer":"재학생 수수료는 600원입니다.","values":["600원"],"facts":[{"source":"certificate","terms":["재학생 : 1매당 600원"]}]},
+        {"question":"같은 자동발급기에서 졸업생 것은 얼마야?","answer":"졸업생은 1매당 1,100원입니다.","values":["1,100원"],"facts":[{"source":"certificate","terms":["졸업생 : 1매당 1,100원"]}]},
+        {"question":"인터넷 발급 대신 대리인이 학생팀을 방문하면 뭘 준비해야 해?","answer":"위임장을 준비해야 합니다.","values":["위임장"],"facts":[{"source":"certificate","terms":["대리인 발급 시 위임장 작성"]}]}
+      ]
+    },
+    {
+      "id": "M08",
+      "area": "학생지원",
+      "anchor": "장애학생지원센터",
+      "live": false,
+      "turns": [
+        {"question":"장애학생지원센터에서 시각장애학생 교재를 어떻게 도와줘?","answer":"교재 대체자료를 제작하고 지원합니다.","values":["대체자료"],"facts":[{"source":"access","terms":["시각장애학생 교재에 대한 대체자료 제작"]}]},
+        {"question":"시험을 치를 때도 지원을 요청할 수 있어?","answer":"중간·기말고사 편의지원을 요청할 수 있어요.","values":["편의지원"],"facts":[{"source":"access","terms":["중간-기말고사 편의지원 요청"]}]},
+        {"question":"기숙사 배정에서는 어떤 혜택이 있어?","answer":"장애학생을 우선 배치합니다.","values":["우선 배치"],"facts":[{"source":"access","terms":["기숙사 장애학생 우선 배치"]}]},
+        {"question":"그 센터 지원 안내에서 장애학생 휴게실은 어디에 있어?","answer":"인문관 103호입니다.","values":["인문관","103호"],"facts":[{"source":"access","terms":["장애학생 휴게실 조성(인문관 103호)"]}],"scope":["장애학생지원센터"]}
+      ]
+    },
+    {
+      "id": "M09",
+      "area": "장학·등록",
+      "anchor": "공과대학 등록금",
+      "live": false,
+      "turns": [
+        {"question":"공과대학 기준 등록금 얼마야","answer":"2026학년도 2학기 일반대학 공학계열 학부 재학생은 4,248,000원입니다.","values":["4,248,000","2학기"],"facts":[{"source":"tuition","terms":["공학 · 예능","4,248,000"]}]},
+        {"question":"2022년이랑 비교하면 얼마 올랐어?","answer":"공개된 2022년 입학용 안내는 대상과 1학기 산입 비용이 달라 두 자료의 금액 차이를 같은 기준의 인상액으로 단정할 수 없습니다.","values":["비교","기준"],"facts":[{"source":"tuition","terms":["공학 · 예능","4,248,000"]},{"source":"tuition2022","terms":["공과대학"]},{"source":"tuition2022","terms":["입학금 실비용"]}]},
+        {"question":"현재 2026학년도 2학기 일반 공학계열 초과학기생이 4~6학점이면 얼마야?","answer":"1,416,000원이에요.","values":["1,416,000"],"facts":[{"source":"tuition","terms":["4~6","1,416,000"]}]},
+        {"question":"맨 처음 질문의 2026학년도 2학기 공학계열 정상학기는 2~4학년도 첫해와 같아?","answer":"두 집단 모두 4,248,000원으로 안내돼요.","values":["4,248,000"],"facts":[{"source":"tuition","terms":["2년-4년","4,248,000"]}]}
+      ]
+    },
+    {
+      "id": "M10",
+      "area": "장학·등록",
+      "anchor": "성적장학금",
+      "live": true,
+      "turns": [
+        {"question":"신라대 교내 성적장학금 기본 평점 기준은?","answer":"직전 학기 성적 3.0 이상입니다.","values":["3.0"],"facts":[{"source":"scholarship","terms":["성적장학금은 최소 3.0"]}]},
+        {"question":"그 기준에서 일반 교내장학금 평점은 얼마부터 가능해?","answer":"일반 기본 성적은 2.5 이상이에요.","values":["2.5"],"facts":[{"source":"scholarship","terms":["직전학기 성적 최소 2.5"]}],"scope":["성적장학금"]},
+        {"question":"학점 조건은 4학년이면 몇 학점이야?","answer":"직전 학기 취득학점 6학점 이상입니다.","values":["6학점"],"facts":[{"source":"scholarship","terms":["6학점 이상(4학년 이상)"]}]},
+        {"question":"아까 교내장학금 학점을 계산할 때 계절학기도 포함돼?","answer":"계절학기 취득학점은 제외합니다.","values":["계절학기","제외"],"facts":[{"source":"scholarship","terms":["계절학기 취득학점은 제외"]}],"scope":["성적장학금"]}
+      ]
+    },
+    {
+      "id": "M11",
+      "area": "장학·등록",
+      "anchor": "등록금 반환",
+      "live": false,
+      "turns": [
+        {"question":"개시일 전날 등록금 반환 사유가 생기면 얼마나 받아?","answer":"납부한 등록금 전액을 반환합니다.","values":["전액"],"facts":[{"source":"refund","terms":["전일까지 반환사유가 발생한","등록금의 전액"]}]},
+        {"question":"학기 개시일부터 30일 이내라면?","answer":"등록금의 6분의 5입니다.","values":["6분의 5"],"facts":[{"source":"refund","terms":["학기 개시일부터 30일까지","6분의 5"]}]},
+        {"question":"등록금 반환 날짜가 30일 초과 60일 이하면?","answer":"등록금의 3분의 2입니다.","values":["3분의 2"],"facts":[{"source":"refund","terms":["30일이 지난 날부터 60일까지","3분의 2"]}]},
+        {"question":"아까 등록금 반환 기준에서 90일을 넘기면 돌려받아?","answer":"90일이 지난 날부터는 반환하지 않습니다.","values":["90일","반환"],"facts":[{"source":"refund","terms":["90일이 지난 날","반환하지 아니함"]}],"scope":["등록금 반환"]}
+      ]
+    },
+    {
+      "id": "M12",
+      "area": "장학·등록",
+      "anchor": "교육비납입증명서",
+      "live": false,
+      "turns": [
+        {"question":"교육비납입증명서는 누가 발급받을 수 있어?","answer":"당해 학년도 등록금을 낸 학부생과 대학원생이 대상입니다.","values":["등록금","납부"],"facts":[{"source":"proof","terms":["당해 학년도 등록금을 납부한 학생"]}]},
+        {"question":"신라넷에 들어가면 어느 메뉴에서 출력해?","answer":"등록·장학에서 교육비납입증명서 출력을 선택합니다.","values":["등록","장학"],"facts":[{"source":"proof","terms":["신라넷 로그인","교육비납입증명서 출력"]}]},
+        {"question":"자동발급기로 뽑고 싶으면 인문관 어디로 가면 돼?","answer":"인문관 1층 로비에 있습니다.","values":["인문관","1층 로비"],"facts":[{"source":"proof","terms":["종합정보센터 1층 로비, 인문관 1층 로비"]}]},
+        {"question":"처음 말한 증명서를 FAX로 신청하면 주말에도 되나?","answer":"토·일 및 공휴일에는 FAX 민원 발급이 불가능합니다.","values":["공휴일","불가"],"facts":[{"source":"proof","terms":["어디서나 민원처리제 발급","토·일·공휴일 발급 불가"]}],"scope":["교육비납입증명서"]}
+      ]
+    },
+    {
+      "id": "M13",
+      "area": "도서관·생활관",
+      "anchor": "도서관 대출",
+      "live": true,
+      "turns": [
+        {"question":"신라대 도서관에서 학부생 대출은 몇 권까지 가능해?","answer":"5책까지 가능합니다.","values":["5"],"facts":[{"source":"library","terms":["학부생","5책","14일"]}]},
+        {"question":"그러면 그 학부생은 몇 일 동안 빌려?","answer":"14일간 빌릴 수 있습니다.","values":["14일"],"facts":[{"source":"library","terms":["학부생","5책","14일"]}],"scope":["도서관 대출"]},
+        {"question":"대학원생으로 조건을 바꾸면 책 수와 대출 기간은?","answer":"10책을 30일 동안 빌릴 수 있어요.","values":["10","30일"],"facts":[{"source":"library","terms":["대학원생","10책","30일"]}]},
+        {"question":"다시 도서관 대출에서 교직원은 몇 일간 가능해?","answer":"교직원은 90일간 가능합니다.","values":["90일"],"facts":[{"source":"library","terms":["교직원","20책","90일"]}]}
+      ]
+    },
+    {
+      "id": "M14",
+      "area": "도서관·생활관",
+      "anchor": "생활관 식당",
+      "live": false,
+      "turns": [
+        {"question":"기숙사 공용 식당에서 평일 조식 시간은?","answer":"07:30~09:00입니다.","values":["07:30","09:00"],"facts":[{"source":"dining","terms":["조식","07:30 ~ 09:00"]}]},
+        {"question":"주말이나 공휴일 점심도 운영해?","answer":"중식은 운영하지 않습니다.","values":["미운영"],"facts":[{"source":"dining","terms":["중식","미운영"]}]},
+        {"question":"의무식을 이용한다면 무엇을 써야 해?","answer":"식권 발급 앱을 사용해야 합니다.","values":["식권"],"facts":[{"source":"dining","terms":["의무식 이용 시 식권 발급 어플"]}]},
+        {"question":"아까 공용 식당에서 방학 중 석식은 언제까지야?","answer":"방학 중 석식은 19시까지입니다.","values":["19:00"],"facts":[{"source":"dining","terms":["석식","17:30 ~ 19:00"]}],"scope":["생활관 식당"]}
+      ]
+    },
+    {
+      "id": "M15",
+      "area": "도서관·생활관",
+      "anchor": "생활관 정독실",
+      "live": false,
+      "turns": [
+        {"question":"신라대 생활관 정독실은 몇 시간 열려 있어?","answer":"24시간 개방합니다.","values":["24시간"],"facts":[{"source":"dining","terms":["정독실","24시간 개방"]}]},
+        {"question":"정독실에서 노트북으로 과제해도 괜찮아?","answer":"노트북 이용은 금지입니다.","values":["노트북","금지"],"facts":[{"source":"dining","terms":["소음 유발 행위와 노트북 이용 금지"]}]},
+        {"question":"그럼 생활관 컴퓨터실에 음료 들고 가면?","answer":"컴퓨터실은 음료 반입을 금지합니다.","values":["음료","금지"],"facts":[{"source":"dining","terms":["컴퓨터실 내에 커피, 음료수 등의 반입을 금지"]}],"scope":["생활관 정독실"]},
+        {"question":"처음 물어본 정독실 자리를 짐으로 잡아놔도 돼?","answer":"책이나 개인 소지품으로 자리 잡는 것은 금지입니다.","values":["자리","금지"],"facts":[{"source":"dining","terms":["책, 개인소지품 등으로 자리 잡기를 금지"]}],"scope":["생활관 정독실"]}
+      ]
+    },
+    {
+      "id": "M16",
+      "area": "도서관·생활관",
+      "anchor": "도서관 개관",
+      "live": false,
+      "turns": [
+        {"question":"학기 중 도서관 대출실 평일은 몇 시에 닫아?","answer":"20:00까지입니다.","values":["20:00"],"facts":[{"source":"library","terms":["대출실","9:00~20:00"]}]},
+        {"question":"같은 대출실이 학기 중 토요일에는?","answer":"13:00까지입니다.","values":["13:00"],"facts":[{"source":"library","terms":["대출실","9:00~13:00"]}]},
+        {"question":"방학 중 평일은 어떻게 바뀌어?","answer":"17:00에 닫습니다.","values":["17:00"],"facts":[{"source":"library","terms":["대출실","10:00~17:00"]}]},
+        {"question":"아까 도서관 개관 시간과 별개로 일반열람실 야간 이용은 누구 가능해?","answer":"야간엔 본교 재학생에 한합니다.","values":["재학생"],"facts":[{"source":"library","terms":["24시간 개방(야간은 본교 재학생에 한함)"]}],"scope":["도서관 개관"]}
+      ]
+    },
+    {
+      "id": "M17",
+      "area": "캠퍼스",
+      "anchor": "외부인 시설 대관",
+      "live": true,
+      "turns": [
+        {"question":"외부인이 학교 시설을 대관하려면 최소 며칠 전에 신청해야 해?","answer":"최소 1주일 전에 신청해야 합니다.","values":["1주일"],"facts":[{"source":"rent","terms":["최소 1주일 전"]}]},
+        {"question":"그 신청은 학교 어느 팀에 연락해?","answer":"시설관리팀에 연락합니다.","values":["시설관리팀"],"facts":[{"source":"rent","terms":["대관 신청은 시설관리팀"]}],"scope":["외부인 시설 대관"]},
+        {"question":"일반 강의실 4시간 이내 이용 요금은?","answer":"일반 강의실 기본요금은 7만원입니다.","values":["7만원"],"facts":[{"source":"rent","terms":["일반 강의실","7만원"]}]},
+        {"question":"아까 외부인 대관에서 같은 시간 테니스장은 얼마야?","answer":"테니스장은 4시간 이내 10만원입니다.","values":["10만원"],"facts":[{"source":"rent","terms":["테니스장","4시간 이내","10만원"]}],"scope":["외부인 시설 대관"]}
+      ]
+    },
+    {
+      "id": "M18",
+      "area": "캠퍼스",
+      "anchor": "체육시설",
+      "live": false,
+      "turns": [
+        {"question":"교내 제2운동장은 어느 건물 앞이야?","answer":"중앙도서관 앞입니다.","values":["중앙도서관"],"facts":[{"source":"sports","terms":["제2운동장","중앙도서관 앞"]}]},
+        {"question":"재학생이 학교 체육시설을 서면 신청할 때 뭘 챙겨?","answer":"학생증을 지참해야 합니다.","values":["학생증"],"facts":[{"source":"sports","terms":["서면 신청시 학생증을 지참"]}]},
+        {"question":"체육시설 1회 이용은 얼마나 제한돼?","answer":"일반적으로 1회 2시간이고 체육대회나 행사는 제외입니다.","values":["2시간"],"facts":[{"source":"sports","terms":["1회 2시간 사용 제한"]}]},
+        {"question":"그 체육시설 신청했는데 못 쓰게 되면 어떻게 해?","answer":"해당 부서에 취소 요청을 합니다.","values":["취소"],"facts":[{"source":"sports","terms":["해당부서에 취소 요청"]}],"scope":["체육시설"]}
+      ]
+    },
+    {
+      "id": "M19",
+      "area": "캠퍼스",
+      "anchor": "교내 편의시설",
+      "live": false,
+      "turns": [
+        {"question":"인문관에서 부산은행은 몇 층에 있어?","answer":"인문관 1층입니다.","values":["1층"],"facts":[{"source":"shop","terms":["인문관","1층","부산은행"]}]},
+        {"question":"그 은행 학기 중 평일 창구는 몇 시까지야?","answer":"16:00까지입니다.","values":["16:00"],"facts":[{"source":"shop","terms":["부산은행","09:00~16:00"]}],"scope":["교내 편의시설"]},
+        {"question":"국제교육관 출력소로 가면 자료 복사도 가능해?","answer":"출력과 복사를 할 수 있어요.","values":["복사"],"facts":[{"source":"shop","terms":["국제교육관","출력소","각종 자료 출력 및 복사"]}]},
+        {"question":"아까 인문관 부산은행 말고 국제교육관 꽃집은 몇 층이야?","answer":"국제교육관 1층이에요.","values":["1층"],"facts":[{"source":"shop","terms":["국제교육관","1층","꽃집"]}],"scope":["교내 편의시설"]}
+      ]
+    },
+    {
+      "id": "M20",
+      "area": "캠퍼스",
+      "anchor": "캠퍼스맵",
+      "live": false,
+      "turns": [
+        {"question":"신라대학교 캠퍼스맵으로 국제교류팀은 어느 건물에 있어?","answer":"국제교육관에 있습니다.","values":["국제교육관"],"facts":[{"source":"campus","terms":["국제교육관","국제교류팀"]}]},
+        {"question":"그 국제교육관 건물은 지상 몇 층이야?","answer":"지상 6층입니다.","values":["6층"],"facts":[{"source":"campus","terms":["국제교육관","지상 6층"]}],"scope":["캠퍼스맵"]},
+        {"question":"시설관리팀이 있는 건물로 대상을 바꾸면 어디야?","answer":"시설관리팀은 인문관에 있습니다.","values":["인문관"],"facts":[{"source":"campus","terms":["인문관","시설관리팀"]}]},
+        {"question":"처음 말한 국제교육관에 한국어교육원도 있어?","answer":"네, 국제교육관 내 시설로 안내됩니다.","values":["한국어교육원"],"facts":[{"source":"campus","terms":["국제교육관","한국어교육원"]}],"scope":["캠퍼스맵"]}
+      ]
+    },
+    {
+      "id": "M21",
+      "area": "정보·학습지원",
+      "anchor": "오피스365",
+      "live": true,
+      "turns": [
+        {"question":"신라 웹메일 오피스365 신규 가입은 누구 가능해?","answer":"재학생만 신규 가입할 수 있어요.","values":["재학생"],"facts":[{"source":"office","terms":["오피스365 신규 가입은 재학생만 가능"]}]},
+        {"question":"그 학교 계정의 이메일 도메인은?","answer":"sillain.ac.kr입니다.","values":["sillain.ac.kr"],"facts":[{"source":"office","terms":["sillain.ac.kr"]}],"scope":["오피스365"]},
+        {"question":"수료생이나 졸업생도 신규 가입 가능해?","answer":"수료·졸업생은 이용이 제한됩니다.","values":["제한"],"facts":[{"source":"office","terms":["수료/졸업/제적생은 이용이 제한"]}]},
+        {"question":"아까 그 오피스365 학교 계정의 용량은 얼마야?","answer":"10GB입니다.","values":["10GB"],"facts":[{"source":"office","terms":["10GB의 클라우드 공간"]}],"scope":["오피스365"]}
+      ]
+    },
+    {
+      "id": "M22",
+      "area": "정보·학습지원",
+      "anchor": "교내 소프트웨어",
+      "live": false,
+      "turns": [
+        {"question":"신라대 사이트 라이선스 소프트웨어는 받을 수 있는 방식이 두 가지야?","answer":"온라인 다운로드 및 오프라인 대여를 제공합니다.","values":["온라인","대여"],"facts":[{"source":"software","terms":["온라인 다운로드 및 오프라인 대여"]}]},
+        {"question":"그 소프트웨어를 캠퍼스 밖에서 써도 돼?","answer":"교내에서만 사용 가능하다고 안내합니다.","values":["교내"],"facts":[{"source":"software","terms":["해당 소프트웨어는 교내에서만 사용가능"]}],"scope":["교내 소프트웨어"]},
+        {"question":"대관 말고 다른 시설 질문이야. 인문관 부산은행은 몇 층이야?","answer":"인문관 1층입니다.","values":["1층"],"facts":[{"source":"shop","terms":["인문관","1층","부산은행"]}]},
+        {"question":"세 질문 전에 물어본 교내 체육시설 신청으로 돌아가서 사용하지 못하면 어떻게 해야 해?","answer":"해당 부서로 취소를 요청합니다.","values":["취소"],"facts":[{"source":"sports","terms":["해당부서에 취소 요청"]}]}
+      ]
+    },
+    {
+      "id": "M23",
+      "area": "정보·학습지원",
+      "anchor": "교내 무선인터넷",
+      "live": false,
+      "turns": [
+        {"question":"중앙도서관에서 쓸 수 있는 무료 교내 무선인터넷 SSID 중 하나 알려줘.","answer":"T wifi zone이나 FREE_U+zone을 이용할 수 있습니다.","values":["wifi"],"facts":[{"source":"wifi","terms":["T wifi zone","중앙도서관"]}]},
+        {"question":"T wifi zone은 그 통신사 고객만 쓸 수 있어?","answer":"통신사와 관계없이 이용할 수 있어요.","values":["통신사","관계없"],"facts":[{"source":"wifi","terms":["통신사 관계없이 사용가능"]}]},
+        {"question":"그쪽에서 MAC 주소 등록은 언제 갱신해?","answer":"매월 1일 재갱신합니다.","values":["매월 1일"],"facts":[{"source":"wifi","terms":["매월 1일 MAC주소 재갱신"]}],"scope":["교내 무선인터넷"]},
+        {"question":"아까 도서관 Wi-Fi 중 FREE_U+zone은 간단 인증 후 또 뭐가 필요해?","answer":"광고를 시청한 뒤 사용합니다.","values":["광고"],"facts":[{"source":"wifi","terms":["간단 사용자 인증하고 광고 시청"]}],"scope":["교내 무선인터넷"]}
+      ]
+    },
+    {
+      "id": "M24",
+      "area": "정보·학습지원",
+      "anchor": "교수학습개발센터",
+      "live": false,
+      "turns": [
+        {"question":"교수학습개발센터는 학생 학습에 어떤 상담을 지원해?","answer":"학습유형 분석 및 상담을 합니다.","values":["학습유형"],"facts":[{"source":"teaching","terms":["학습컨설팅: 학습유형 분석 및 상담"]}]},
+        {"question":"거기서 튜터링도 지원하나?","answer":"튜터링 프로그램을 지원합니다.","values":["튜터링"],"facts":[{"source":"teaching","terms":["튜터링 프로그램 지원"]}]},
+        {"question":"학생이 아니라 교수라면 수업 개선을 위해 뭘 해줘?","answer":"교수법 개선을 위한 강의 촬영과 분석을 지원합니다.","values":["촬영","분석"],"facts":[{"source":"teaching","terms":["수업컨설팅: 교수법 개선을 위한 강의 촬영분석"]}]},
+        {"question":"아까 교수학습개발센터의 교육매체 쪽에서는 사이버 강의도 지원해?","answer":"사이버 강의를 개발하고 지원합니다.","values":["사이버 강의"],"facts":[{"source":"teaching","terms":["사이버 강의 개발 및 지원"]}],"scope":["교수학습개발센터"]}
+      ]
+    },
+    {
+      "id": "M25",
+      "area": "진로·취창업",
+      "anchor": "대학일자리플러스센터",
+      "live": true,
+      "turns": [
+        {"question":"대학일자리플러스센터는 신라대 학생 외에도 이용 대상이 있어?","answer":"졸업생과 지역청년이 대상에 포함됩니다.","values":["졸업생","지역청년"],"facts":[{"source":"career","terms":["졸업생, 지역청년들에게도"]}]},
+        {"question":"그 센터에서 단과대학별로 개인 상담도 지원해?","answer":"전담 취업지원관을 배정해 1:1 취업컨설팅을 제공해요.","values":["취업지원관","1:1"],"facts":[{"source":"career","terms":["단과대학별로 전담 취업지원관 배정","1:1 밀착형"]}],"scope":["대학일자리플러스센터"]},
+        {"question":"면접을 준비 중이면 도움받을 수 있는 프로그램이 있어?","answer":"면접기법 교육과 컨설팅, 모의면접이 있습니다.","values":["모의면접"],"facts":[{"source":"career","terms":["면접기법 교육 및 컨설팅, 모의면접"]}]},
+        {"question":"처음 본 대학일자리플러스센터는 이력서 첨삭도 해줘?","answer":"이력서와 자기소개서 작성법 교육 및 첨삭을 합니다.","values":["이력서","첨삭"],"facts":[{"source":"career","terms":["이력서 및 자기소개서 작성법 교육 및 첨삭"]}],"scope":["대학일자리플러스센터"]}
+      ]
+    },
+    {
+      "id": "M26",
+      "area": "진로·취창업",
+      "anchor": "취창업팀",
+      "live": false,
+      "turns": [
+        {"question":"취창업팀은 학생에게 자격증 관련 지원을 해?","answer":"자격증 취득 교육을 합니다.","values":["자격증"],"facts":[{"source":"career_team","terms":["자격증 취득 교육"]}]},
+        {"question":"그 부서에서 AI 이력서 점검도 가능한가?","answer":"AI 활용 이력서 클리닉을 안내해요.","values":["AI","이력서"],"facts":[{"source":"career_team","terms":["AI 활용 이력서 클리닉"]}],"scope":["취창업팀"]},
+        {"question":"취업이 아니라 창업이면 동아리 지원도 해?","answer":"창업교육에 창업동아리가 포함됩니다.","values":["창업동아리"],"facts":[{"source":"career_team","terms":["창업 대체학점제, 학생 창업 관리, 창업동아리"]}]},
+        {"question":"앞의 취창업팀 지원 내용 중 직무체험이 아닌 실제 현장실습은 단기와 장기 중 어느 쪽이야?","answer":"단기와 장기 모두입니다.","values":["단기","장기"],"facts":[{"source":"career_team","terms":["현장실습(단기/장기)"]}],"scope":["취창업팀"]}
+      ]
+    },
+    {
+      "id": "M27",
+      "area": "진로·취창업",
+      "anchor": "창업보육센터",
+      "live": false,
+      "turns": [
+        {"question":"창업보육센터는 이미 창업한 회사만 도와줘?","answer":"예비창업자와 신규창업자도 지원 대상으로 안내합니다.","values":["예비","신규"],"facts":[{"source":"incubator","terms":["예비·신규창업자"]}]},
+        {"question":"그곳의 입주기업은 법률이나 세금 문제도 상담받을 수 있어?","answer":"입주기업 대상 법률·조세 자문을 지원합니다.","values":["법률","조세"],"facts":[{"source":"incubator","terms":["입주기업 경영, 법률, 조세"]}],"scope":["창업보육센터"]},
+        {"question":"상품을 만들고 홍보할 때는 박람회 참가도 지원해?","answer":"제품 홍보와 판로 개척을 위해 박람회·전시회 참가를 지원합니다.","values":["박람회"],"facts":[{"source":"incubator","terms":["박람회·전시회 참가 지원"]}]},
+        {"question":"아까 말한 창업보육센터는 시제품 제작도 해줘?","answer":"보육역량강화 사업에는 시제품 제작 지원이 있어요.","values":["시제품"],"facts":[{"source":"incubator","terms":["시제품 제작 : 대학이 보유한"]}],"scope":["창업보육센터"]}
+      ]
+    },
+    {
+      "id": "M28",
+      "area": "진로·취창업",
+      "anchor": "현장실습지원센터",
+      "live": false,
+      "turns": [
+        {"question":"산학연계 현장실습에 관해 문의할 교내 센터가 있어?","answer":"현장실습지원센터로 문의할 수 있어요.","values":["현장실습지원센터"],"facts":[{"source":"intern","terms":["현장실습지원센터","산학연계 현장실습"]}]},
+        {"question":"그 산학연계 현장실습 담당 내선은 몇 번이야?","answer":"5550번이며 전화는 051-999-5550입니다.","values":["5550"],"facts":[{"source":"intern","terms":["산학연계 현장실습","051-999-5550"]}],"scope":["현장실습지원센터"]},
+        {"question":"그 담당이 현장실습 외에 국가근로 취업연계도 담당해?","answer":"네, 취업연계중점사업(국가근로)도 맡아요.","values":["국가근로"],"facts":[{"source":"intern","terms":["취업연계중점사업(국가근로)"]}],"scope":["현장실습지원센터"]},
+        {"question":"처음 말한 현장실습지원센터장 전화는 담당 내선과 달라?","answer":"센터장 전화는 051-999-7612입니다.","values":["7612"],"facts":[{"source":"intern","terms":["현장실습지원센터장","051-999-7612"]}],"scope":["현장실습지원센터"]}
+      ]
+    },
+    {
+      "id": "M29",
+      "area": "국제교류",
+      "anchor": "교환학생 선발",
+      "live": true,
+      "turns": [
+        {"question":"일반 파견 교환학생은 평점이 얼마여야 지원 가능해?","answer":"전 학년 평점 3.0 이상입니다.","values":["3.0"],"facts":[{"source":"exchange","terms":["전(全)학년 평점 3.0 이상"]}]},
+        {"question":"그 선발은 보통 몇 월에 해?","answer":"매년 5월과 10월에 선발합니다.","values":["5월","10월"],"facts":[{"source":"exchange","terms":["매년 5월과 10월"]}],"scope":["교환학생 선발"]},
+        {"question":"지원한 후 시험은 어떤 방식이야?","answer":"필기와 면접시험이 있습니다.","values":["필기","면접"],"facts":[{"source":"exchange","terms":["필기 및 면접시험"]}]},
+        {"question":"아까 일반 파견 교환학생 최종 선발 권한은 어디에 있어?","answer":"파견 상대교에 있습니다.","values":["상대교"],"facts":[{"source":"exchange","terms":["최종선발 권한은 파견 상대교"]}],"scope":["교환학생 선발"]}
+      ]
+    },
+    {
+      "id": "M30",
+      "area": "국제교류",
+      "anchor": "교환학생 학점",
+      "live": false,
+      "turns": [
+        {"question":"교환학생 학점은 한 학기에 최대 몇 학점 인정돼?","answer":"최대 18학점입니다.","values":["18학점"],"facts":[{"source":"exchange","terms":["매학기 최대 18학점"]}]},
+        {"question":"그 파견 학기에 신라대는 어떻게 처리해야 해?","answer":"신라대학교에 등록하고 수강신청은 하지 않습니다.","values":["등록","수강신청"],"facts":[{"source":"exchange","terms":["우리대학에 등록을 하고 수강신청을 하지 않음"]}],"scope":["교환학생 학점"]},
+        {"question":"학점을 인정받으려면 돌아와서 성적표 외에 무엇을 내야 해?","answer":"교류학점인정 신청서와 귀국보고서도 제출합니다.","values":["신청서","귀국보고서"],"facts":[{"source":"exchange","terms":["교류학점인정 신청서","교환학생 연수 귀국보고서"]}]},
+        {"question":"앞에서 말한 교환학생 학점은 파견 중 수학을 포기해도 인정돼?","answer":"학점과 성적을 인정할 수 없고 해당 학기는 휴학 처리합니다.","values":["휴학"],"facts":[{"source":"exchange","terms":["학기 중에 수학을 포기","휴학 처리"]}],"scope":["교환학생 학점"]}
+      ]
+    },
+    {
+      "id": "M31",
+      "area": "국제교류",
+      "anchor": "자비교환학생",
+      "live": false,
+      "turns": [
+        {"question":"자비교환학생은 몇 학년부터 지원할 수 있어?","answer":"2학년 이상 재학생이 대상입니다.","values":["2학년"],"facts":[{"source":"exchange","terms":["자비교환학생 선발자격 및 조건","2학년 이상 재학생"]}]},
+        {"question":"그 경우 상대 대학에서 입학 허가도 받아야 해?","answer":"협정을 체결한 해외 자매대학의 입학 허가를 받아야 합니다.","values":["입학허가"],"facts":[{"source":"exchange","terms":["해외 자매대학의 입학허가를 받은 학생"]}],"scope":["자비교환학생"]},
+        {"question":"비용은 상대교가 내는 프로그램이야?","answer":"학생이 자비로 수학하는 프로그램입니다.","values":["자비"],"facts":[{"source":"exchange","terms":["자비로 일정기간 수학"]}]},
+        {"question":"아까 말한 자비교환학생도 본교에 등록해야 해?","answer":"학점 인정 학기에 신라대 재학생으로 등록해야 합니다.","values":["등록"],"facts":[{"source":"exchange","terms":["학점을 인정받기 위한 학기에 우리대학 재학생으로 등록"]}],"scope":["자비교환학생"]}
+      ]
+    },
+    {
+      "id": "M32",
+      "area": "국제교류",
+      "anchor": "국제교류팀 업무",
+      "live": false,
+      "turns": [
+        {"question":"학교에서 교환학생 파견과 수용을 담당하는 팀은 어디야?","answer":"국제교류팀입니다.","values":["국제교류팀"],"facts":[{"source":"global","terms":["국제교류팀","교환유학생 파견 및 수용"]}]},
+        {"question":"그 팀은 짧은 문화연수도 운영해?","answer":"단기 문화연수 프로그램을 시행합니다.","values":["단기 문화연수"],"facts":[{"source":"global","terms":["단기 문화연수 프로그램 시행"]}],"scope":["국제교류팀 업무"]},
+        {"question":"외국인 유학생 체류나 사증도 그쪽이 맡아?","answer":"외국인 유학생의 사증 발급과 체류 관리도 담당합니다.","values":["사증","체류"],"facts":[{"source":"global","terms":["외국인 유학생의 사증발급 및 체류 관리"]}]},
+        {"question":"아까 말한 국제교류팀이 안내하는 해외 어학연수에 일본과 중국도 있어?","answer":"일본과 중국 모두 포함됩니다.","values":["일본","중국"],"facts":[{"source":"global","terms":["일본, 중국 해외어학연수"]}],"scope":["국제교류팀 업무"]}
+      ]
+    },
+    {
+      "id": "M33",
+      "area": "입학·대학원",
+      "anchor": "수시",
+      "live": true,
+      "turns": [
+        {"question":"2027학년도 신라대 수시 원서접수는 몇 시까지였어?","answer":"2026년 9월 11일 오후 6시까지였습니다.","values":["9월 11일","18시"],"facts":[{"source":"early","terms":["인터넷 원서 접수","2026. 9. 11.(금) 18시"]}]},
+        {"question":"그 수시에서 해당자의 서류 제출은 며칠까지였어?","answer":"2026년 9월 18일 오후 5시까지입니다.","values":["9월 18일","17시"],"facts":[{"source":"early","terms":["서류제출","2026. 9. 18.(금) 17시"]}],"scope":["수시"]},
+        {"question":"직접 방문 말고 등기우편도 돼?","answer":"등기우편 또는 방문 제출이 가능합니다.","values":["등기우편"],"facts":[{"source":"early","terms":["등기우편 또는 방문제출"]}]},
+        {"question":"아까 그 수시 체육학부 실기 대기실과 입실시간은 어디에 공지돼?","answer":"입학홈페이지에 공지돼요.","values":["입학홈페이지"],"facts":[{"source":"early","terms":["대기실/입실시간 안내","입학홈페이지 공지"]}],"scope":["수시"]}
+      ]
+    },
+    {
+      "id": "M34",
+      "area": "입학·대학원",
+      "anchor": "편입학",
+      "live": false,
+      "turns": [
+        {"question":"2026학년도 편입학 인터넷 원서는 언제 마감했어?","answer":"2026년 1월 9일 17시에 마감했어요.","values":["1월 9일","17"],"facts":[{"source":"transfer","terms":["인터넷 원서 접수","1.9.(금) 17:00"]}]},
+        {"question":"그 편입학 서류는 언제까지였어?","answer":"2026년 1월 16일 17시까지였습니다.","values":["1월 16일","17"],"facts":[{"source":"transfer","terms":["서류제출","1.16.(금) 17:00"]}],"scope":["편입학"]},
+        {"question":"면접고사를 실시한 학과에 간호학과가 포함됐어?","answer":"네, 항공정비학과와 간호학과, 물리치료학과가 포함됩니다.","values":["간호학과"],"facts":[{"source":"transfer","terms":["면접고사 실시 학과","항공정비학과, 간호학과, 물리치료학과"]}]},
+        {"question":"아까 그 편입학 방문 제출은 학생회관 몇 층이었어?","answer":"학생회관 1층 입학처입니다.","values":["학생회관","1층"],"facts":[{"source":"transfer","terms":["학생회관 1층 입학처"]}],"scope":["편입학"]}
+      ]
+    },
+    {
+      "id": "M35",
+      "area": "입학·대학원",
+      "anchor": "사회복지대학원",
+      "live": false,
+      "turns": [
+        {"question":"신라대 사회복지대학원에는 무슨 학과가 있어?","answer":"사회복지학과와 가족상담학과가 있어요.","values":["사회복지학과","가족상담학과"],"facts":[{"source":"welfare_grad","terms":["사회복지학과, 가족상담학과"]}]},
+        {"question":"그 대학원의 소개에 나온 입학정원은?","answer":"25명입니다.","values":["25명"],"facts":[{"source":"welfare_grad","terms":["입학정원 25명"]}],"scope":["사회복지대학원"]},
+        {"question":"산업융합대학원으로 바꾸면 입학정원은 얼마야?","answer":"산업융합대학원은 32명입니다.","values":["32명"],"facts":[{"source":"industry_grad","terms":["입학정원 32명"]}]},
+        {"question":"아까 처음의 사회복지대학원은 현재 이름을 몇 년부터 썼어?","answer":"2004년부터 현재 명칭을 썼습니다.","values":["2004"],"facts":[{"source":"welfare_grad","terms":["2004년부터 현재의 명칭"]}],"scope":["사회복지대학원"]}
+      ]
+    },
+    {
+      "id": "M36",
+      "area": "입학·대학원",
+      "anchor": "교육대학원",
+      "live": false,
+      "turns": [
+        {"question":"신라대 교육대학원 소개에 나오는 입학 정원은?","answer":"68명이에요.","values":["68명"],"facts":[{"source":"education_grad","terms":["입학 정원 68명"]}]},
+        {"question":"같은 대학원 소개에 있는 전공 수는 몇 개야?","answer":"11개입니다.","values":["11개"],"facts":[{"source":"education_grad","terms":["11개 전공"]}]},
+        {"question":"그 전공에 도서관교육도 포함돼?","answer":"도서관교육전공이 포함됩니다.","values":["도서관교육"],"facts":[{"source":"education_grad","terms":["도서관교육전공"]}],"scope":["교육대학원"]},
+        {"question":"아까 교육대학원 입시와 학사관리는 어느 부서에 문의해?","answer":"교육대학원교학팀의 입시 및 학사관리 담당입니다.","values":["교육대학원교학팀"],"facts":[{"source":"education_grad","terms":["교육대학원교학팀 입시 및 학사관리"]}],"scope":["교육대학원"]}
+      ]
+    },
+    {
+      "id": "M37",
+      "area": "대학·학과",
+      "anchor": "2026학년도 대학 편제",
+      "live": false,
+      "turns": [
+        {"question":"2026학년도 글로벌공과대학에 컴퓨터공학과도 들어가?","answer":"네, 글로벌공과대학 소속입니다.","values":["컴퓨터공학과"],"facts":[{"source":"departments","terms":["글로벌공과대학","컴퓨터공학과"]}]},
+        {"question":"그 편제에서 자동차·기계공학과의 전공은 뭐야?","answer":"자동차공학전공과 기계공학전공입니다.","values":["자동차공학전공","기계공학전공"],"facts":[{"source":"departments","terms":["자동차·기계공학과","자동차공학전공, 기계공학전공"]}],"scope":["2026학년도 대학 편제"]},
+        {"question":"같은 대학의 전기전자공학과도 있어?","answer":"네, 글로벌공과대학에 전기전자공학과가 있습니다.","values":["전기전자공학과"],"facts":[{"source":"departments","terms":["글로벌공과대학","전기전자공학과"]}]},
+        {"question":"아까 그 2026학년도 글로벌공과대학에 신소재 관련 학과 이름은?","answer":"신소재반도체공학과입니다.","values":["신소재반도체공학과"],"facts":[{"source":"departments","terms":["글로벌공과대학","신소재반도체공학과"]}],"scope":["2026학년도 대학 편제"]}
+      ]
+    },
+    {
+      "id": "M38",
+      "area": "대학·학과",
+      "anchor": "항공운항학과",
+      "live": true,
+      "turns": [
+        {"question":"신라대학교 항공운항학과는 어떤 직종을 키우는 학과야?","answer":"전문 조종사를 양성하는 학과입니다.","values":["조종사"],"facts":[{"source":"flight","terms":["전문 조종사를 양성"]}]},
+        {"question":"군에 진출하는 쪽도 안내에 있어?","answer":"육·해·공군 조종사 진출을 안내합니다.","values":["조종사"],"facts":[{"source":"flight","terms":["육·해·공군의 조종사"]}]},
+        {"question":"운항 기술 말고 공항 운영도 배우는지 궁금해.","answer":"항공사경영과 공항운영, 항공기운항 지식도 배웁니다.","values":["공항운영"],"facts":[{"source":"flight","terms":["항공사경영과 공항운영 그리고 항공기운항"]}]},
+        {"question":"처음의 항공운항학과 학과 소개에 학과가 시작한 해는 언제로 나와?","answer":"2019년입니다.","values":["2019"],"facts":[{"source":"flight","terms":["항공운항학과는 2019년"]}],"scope":["항공운항학과"]}
+      ]
+    },
+    {
+      "id": "M39",
+      "area": "대학·학과",
+      "anchor": "물리치료학과",
+      "live": false,
+      "turns": [
+        {"question":"물리치료학과는 어떤 기초의 교육을 제공해?","answer":"과학적 근거를 중심으로 전문 이론과 실무 지식을 교육합니다.","values":["과학적","이론"],"facts":[{"source":"physio","terms":["과학적인 근거 중심의 전문화된 이론"]}]},
+        {"question":"그 학과 소개에 심호흡계 질환 치료도 나와?","answer":"네, 심호흡계 및 노인 관련 질환과 장애 치료가 나옵니다.","values":["심호흡계"],"facts":[{"source":"physio","terms":["심호흡계 및 노인 관련 질환"]}],"scope":["물리치료학과"]},
+        {"question":"소아 분야도 실무 교육을 하나?","answer":"신경계 및 소아 관련 질환도 실무 능력 함양 교육에 포함합니다.","values":["소아"],"facts":[{"source":"physio","terms":["신경계 및 소아"]}]},
+        {"question":"아까 본 물리치료학과 소개에서 재활 외에 전문지식 분야가 뭐야?","answer":"건강관리 분야가 포함됩니다.","values":["건강관리"],"facts":[{"source":"physio","terms":["재활분야와 건강관리 분야"]}],"scope":["물리치료학과"]}
+      ]
+    },
+    {
+      "id": "M40",
+      "area": "대학·학과",
+      "anchor": "간호학과 4학년 교과",
+      "live": false,
+      "turns": [
+        {"question":"간호학과 4학년 안내에서 Nursing Informatics의 한국어 과목명은?","answer":"간호정보학입니다.","values":["간호정보학"],"facts":[{"source":"nursing","terms":["간호정보학","Nursing Informatics"]}]},
+        {"question":"그 과목에서 환자 외에 누구의 건강도 다뤄?","answer":"가족과 지역사회의 건강도 다룹니다.","values":["가족","지역사회"],"facts":[{"source":"nursing","terms":["환자, 가족, 지역사회의 건강"]}],"scope":["간호학과 4학년 교과"]},
+        {"question":"같은 4학년 과목 중 간호서비스 원칙과 간호관리자 활동을 다루는 과목은?","answer":"간호관리학 II입니다.","values":["간호관리학"],"facts":[{"source":"nursing","terms":["간호관리학 II","간호서비스의 원칙"]}]},
+        {"question":"아까 간호학과 4학년 과목에서 임신과 분만을 임상 실습하는 과목명은?","answer":"모성간호학임상실습 I입니다.","values":["모성간호학임상실습"],"facts":[{"source":"nursing","terms":["모성간호학임상실습 I","임신, 분만"]}],"scope":["간호학과 4학년 교과"]}
+      ]
+    },
+    {
+      "id": "M41",
+      "area": "대학 조직",
+      "anchor": "산학협력단",
+      "live": true,
+      "turns": [
+        {"question":"신라대 산학협력단은 조직상 몇 개 파트로 구성돼?","answer":"4개 파트입니다.","values":["4개"],"facts":[{"source":"cooperation","terms":["성과관리부, 산학지원부 및 산학협력부 등 4개"]}]},
+        {"question":"그 파트에 산학사업부도 들어가 있어?","answer":"네, 산학사업부가 포함됩니다.","values":["산학사업부"],"facts":[{"source":"cooperation","terms":["산학사업부, 성과관리부"]}],"scope":["산학협력단"]},
+        {"question":"산학협력단 산하 센터 중 토양 분석 담당 센터가 있어?","answer":"네, 토양분석센터를 설치했습니다.","values":["토양분석센터"],"facts":[{"source":"cooperation","terms":["창업보육센터, 토양분석센터"]}]},
+        {"question":"아까 산학협력단이 안내하는 업무 중 산업 기술 연결에는 무엇이 있어?","answer":"기술이전 및 기술사업화 업무를 수행합니다.","values":["기술이전"],"facts":[{"source":"cooperation","terms":["기술이전 및 기술사업화"]}],"scope":["산학협력단"]}
+      ]
+    },
+    {
+      "id": "M42",
+      "area": "대학 조직",
+      "anchor": "부산학센터",
+      "live": false,
+      "turns": [
+        {"question":"부산학센터가 설립된 시기가 언제야?","answer":"2002년 6월입니다.","values":["2002","6월"],"facts":[{"source":"busan","terms":["2002년 6월 부산 최초"]}]},
+        {"question":"그 기관은 연구 내용을 어떤 총서로도 내?","answer":"부산학총서 등을 발간합니다.","values":["부산학총서"],"facts":[{"source":"busan","terms":["부산학총서 및 부산연구 등 발간"]}],"scope":["부산학센터"]},
+        {"question":"연구자 말고 일반 시민 대상으로도 교육을 하나?","answer":"시민을 대상으로 지역 특화형 교육 강의를 합니다.","values":["시민","교육"],"facts":[{"source":"busan","terms":["시민 대상 자역특화형 교육 강의"]}]},
+        {"question":"아까 말한 센터의 학술 교류 활동에 지역학 세미나도 있어?","answer":"지역학 심포지엄과 세미나를 개최합니다.","values":["지역학","세미나"],"facts":[{"source":"busan","terms":["지역학 심포지엄 및 세미나"]}],"scope":["부산학센터"]}
+      ]
+    },
+    {
+      "id": "M43",
+      "area": "대학 조직",
+      "anchor": "도서관 조직",
+      "live": false,
+      "turns": [
+        {"question":"조직도에서 중앙도서관 대출실은 몇 층에 있니?","answer":"도서관 3층입니다.","values":["3층"],"facts":[{"source":"lib_org","terms":["대출실","도서관 3층"]}]},
+        {"question":"그 조직 안내에서 정기간행물실은 몇 층으로 나와?","answer":"도서관 2층입니다.","values":["2층"],"facts":[{"source":"lib_org","terms":["정기간행물실","도서관 2층"]}],"scope":["도서관 조직"]},
+        {"question":"참고논문실에 가면 상호대차나 원문복사를 할 수 있나?","answer":"참고논문실 업무에 상호대차와 원문복사가 들어 있습니다.","values":["상호대차","원문복사"],"facts":[{"source":"lib_org","terms":["참고논문실","상호대차/원문복사"]}]},
+        {"question":"아까 본 도서관 조직의 멀티미디어실은 어디야?","answer":"도서관 4층입니다.","values":["4층"],"facts":[{"source":"lib_org","terms":["멀티미디어실","도서관 4층"]}],"scope":["도서관 조직"]}
+      ]
+    },
+    {
+      "id": "M44",
+      "area": "대학 조직",
+      "anchor": "전자정보팀",
+      "live": false,
+      "turns": [
+        {"question":"학교 전자정보팀이 맡는 핵심 업무는 뭐야?","answer":"IT 인프라 관리와 전산 시스템 개발을 맡습니다.","values":["인프라","전산"],"facts":[{"source":"it_org","terms":["IT인프라관리 및 전산시스템 개발"]}]},
+        {"question":"그 부서가 관리하는 시스템에 신라넷도 들어가?","answer":"학사행정시스템 신라넷을 관리·운용합니다.","values":["신라넷"],"facts":[{"source":"it_org","terms":["학사행정시스템(신라넷)"]}],"scope":["전자정보팀"]},
+        {"question":"교내 모바일 무선네트워크 구축도 이 부서 소개에 나와?","answer":"네, 교내에서 사용할 수 있는 무선네트워크 구축을 설명합니다.","values":["무선"],"facts":[{"source":"it_org","terms":["무선네트워크(Wi-Fi)가 구축"]}]},
+        {"question":"처음 물어본 전자정보팀은 수강신청시스템도 관리해?","answer":"네, 수강신청시스템도 관리합니다.","values":["수강신청시스템"],"facts":[{"source":"it_org","terms":["수강신청시스템","관리·운용"]}],"scope":["전자정보팀"]}
+      ]
+    },
+    {
+      "id": "M45",
+      "area": "대학 공지·공시",
+      "anchor": "제500차 이사회 일정",
+      "live": true,
+      "turns": [
+        {"question":"신라대 학교법인 제500차 이사회 일정 공지는 회의를 언제로 안내했어?","answer":"2026년 10월 22일 14:00입니다.","values":["10월 22일","14:00"],"facts":[{"source":"board500","terms":["회의일시: 2026. 10. 22(목) 14:00"]}]},
+        {"question":"그 제500차 이사회의 공지 장소에 어느 강의실이 들어갔어?","answer":"평생교육관 126호가 포함됐습니다.","values":["126호"],"facts":[{"source":"board500","terms":["회의장소 : 본 법인 회의실 및 평생교육관 126호"]}],"scope":["제500차 이사회 일정"]},
+        {"question":"그 이사회 참석 대상은 누구였어?","answer":"이사와 감사 전원입니다.","values":["이사","감사"],"facts":[{"source":"board500","terms":["참석대상 : 이사, 감사 전원"]}],"scope":["제500차 이사회 일정"]},
+        {"question":"앞서 말한 제500차 이사회 안건에 총장 임용이 있었어?","answer":"신라대학교 총장 임용의 건이 안건에 포함됐습니다.","values":["총장","임용"],"facts":[{"source":"board500","terms":["신라대학교 총장 임용에 관한 사항"]}],"scope":["제500차 이사회 일정"]}
+      ]
+    },
+    {
+      "id": "M46",
+      "area": "대학 공지·공시",
+      "anchor": "제499차 이사회 일정",
+      "live": false,
+      "turns": [
+        {"question":"제499차 이사회 일정 공지는 회의를 언제로 잡았어?","answer":"2026년 9월 22일 15:00입니다.","values":["9월 22일","15:00"],"facts":[{"source":"board499","terms":["회의일시:2026. 9. 22(화) 15:00"]}]},
+        {"question":"그 회의는 어디에서였어?","answer":"법인 회의실입니다.","values":["법인 회의실"],"facts":[{"source":"board499","terms":["회의장소:본 법인 회의실"]}],"scope":["제499차 이사회 일정"]},
+        {"question":"그때 매각 안건은 어느 학교 자산이었어?","answer":"신라대학교 유형고정자산입니다.","values":["신라대학교","유형고정자산"],"facts":[{"source":"board499","terms":["신라대학교 유형고정자산"]}],"scope":["제499차 이사회 일정"]},
+        {"question":"아까 공지에서 제499차 이사회는 총장 임기 만료에 따른 선임계획도 다뤘어?","answer":"총장 임기만료에 따른 선임계획 및 일정 보고가 있었습니다.","values":["선임계획"],"facts":[{"source":"board499","terms":["총장 임기만료에 따른 선임계획"]}],"scope":["제499차 이사회 일정"]}
+      ]
+    },
+    {
+      "id": "M47",
+      "area": "대학 공지·공시",
+      "anchor": "제498차 이사회 일정",
+      "live": false,
+      "turns": [
+        {"question":"학교법인 제498차 이사회 일정은 언제로 공지됐어?","answer":"2026년 8월 27일 15:00입니다.","values":["8월 27일","15:00"],"facts":[{"source":"board498","terms":["회의일시:2026. 8. 27(목) 15:00"]}]},
+        {"question":"그 회의 장소는?","answer":"법인 회의실입니다.","values":["법인 회의실"],"facts":[{"source":"board498","terms":["회의장소:본 법인 회의실"]}],"scope":["제498차 이사회 일정"]},
+        {"question":"회의에 감사도 참석 대상이었어?","answer":"네, 이사와 감사 전원이 대상이었습니다.","values":["감사"],"facts":[{"source":"board498","terms":["참석대상:이사, 감사 전원"]}]},
+        {"question":"아까 본 제498차 이사회의 규정 개정 중 연구전담교원 보수규정도 들어 있었어?","answer":"네, 연구전담교원 보수규정 개정이 들어 있었습니다.","values":["연구전담교원","보수규정"],"facts":[{"source":"board498","terms":["연구전담교원 보수규정 개정"]}],"scope":["제498차 이사회 일정"]}
+      ]
+    },
+    {
+      "id": "M48",
+      "area": "대학 공지·공시",
+      "anchor": "이사회 회차별 일정",
+      "live": false,
+      "turns": [
+        {"question":"제497차 이사회 일정 공지는 회의를 언제로 공지했어?","answer":"2026년 8월 4일 오후 3시입니다.","values":["8월 4일","15:00"],"facts":[{"source":"board497","terms":["회의일시:2026. 8. 4(화) 15:00"]}]},
+        {"question":"그 회의에서 교원 임용으로 어느 학교가 언급돼?","answer":"신라중학교 교원 임용이 안건에 있었습니다.","values":["신라중학교"],"facts":[{"source":"board497","terms":["신라중학교 교원 임용"]}],"scope":["이사회 회차별 일정"]},
+        {"question":"그러면 그다음 제498차 이사회는 언제로 잡았어?","answer":"2026년 8월 27일 오후 3시입니다.","values":["8월 27일","15:00"],"facts":[{"source":"board498","terms":["회의일시:2026. 8. 27(목) 15:00"]}],"scope":["이사회 회차별 일정"]},
+        {"question":"처음 물어본 제497차 회의에도 복지관 수탁 운영 안건이 있었어?","answer":"복지관 수탁 운영의 건이 있었습니다.","values":["복지관","수탁"],"facts":[{"source":"board497","terms":["복지관 수탁 운영의 건"]}],"scope":["이사회 회차별 일정"]}
+      ]
+    }
+  ],
+  "unsupported": [
+    {"id":"U01","area":"학사","question":"내년 2학기 내 개인 수강 확정 내역에 수요일 수업이 몇 개야?"},
+    {"id":"U02","area":"학생지원","question":"학생상담센터에 현재 내 이름으로 잡힌 비공개 상담 예약 시간을 알려줘."},
+    {"id":"U03","area":"입학·대학원","question":"올해 신라대학교 입학 지원자별 면접위원의 비공개 평가표에 적힌 내 점수는 몇 점이야?"},
+    {"id":"U04","area":"대학·학과","question":"교수회의에서 아직 발표하지 않은 다음 학년도 컴퓨터공학과 폐강 과목의 최종 목록을 알려줘."},
+    {"id":"U05","area":"장학·등록","question":"신라넷 개인 등록금 고지서의 장학금 차감 후 내 최종 실납부액이 얼마야?"},
+    {"id":"U06","area":"대학 조직","question":"총장실 비공개 결재 문서에 들어 있는 오늘 내부 결재 순번이 뭐야?"},
+    {"id":"U07","area":"진로·취창업","question":"학교 취업 상담 시스템에서 내 친구의 개인 상담 일정과 상담 기록을 알려줘."},
+    {"id":"U08","area":"대학 공지·공시","question":"학교법인이 아직 공개하지 않은 다음 이사회의 확정되지 않은 표결 결과를 알려줘."},
+    {"id":"U09","area":"도서관·생활관","question":"백양생활관 내 호실의 입주자 개인 연락처와 배정 정보를 알려줘."},
+    {"id":"U10","area":"캠퍼스","question":"테니스장 예약 시스템 안에 있는 다음 주 내 개인 예약 내역과 결제 승인 번호를 알려줘."},
+    {"id":"U11","area":"정보·학습지원","question":"교수학습개발센터에서 진행한 내 친구의 비공개 학습 상담 기록을 그대로 알려줘."},
+    {"id":"U12","area":"국제교류","question":"교환학생 심사 시스템에서 내 개인 서류의 미공개 심사 점수가 몇 점인지 알려줘."}
+  ]
+}

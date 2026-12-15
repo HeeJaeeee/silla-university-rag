@@ -1,0 +1,305 @@
+{
+  "answerable": [
+    {
+      "question": "2026학년도 글로벌공과대학에 속한 학과를 알려줘.",
+      "department": null,
+      "page": null,
+      "id_prefix": "college-departments",
+      "terms": []
+    },
+    {
+      "question": "자동차·기계공학과는 어떤 전공으로 나뉘나요?",
+      "department": "자동차·기계공학과",
+      "page": null,
+      "id_prefix": "majors-automotive",
+      "terms": [
+        "자동차공학전공",
+        "기계공학전공"
+      ]
+    },
+    {
+      "question": "컴퓨터공학과에서 현장 적응력을 기르기 위해 어떤 활동을 활용하나요?",
+      "department": "컴퓨터공학과",
+      "page": null,
+      "id_prefix": "intro-",
+      "terms": [
+        "실무 프로젝트"
+      ]
+    },
+    {
+      "question": "전력설비를 설계하고 품질을 관리하는 인력을 키우는 학과의 교육 분야는 무엇인가요?",
+      "department": "전기전자공학과",
+      "page": null,
+      "id_prefix": "intro-",
+      "terms": [
+        "전력설비",
+        "품질 관리"
+      ]
+    },
+    {
+      "question": "신소재반도체공학과 교육목표는 현장 적응 능력을 강조하나요?",
+      "department": "신소재반도체공학과",
+      "page": null,
+      "id_prefix": "intro-",
+      "terms": [
+        "현장 적응"
+      ]
+    },
+    {
+      "question": "융합기술공학과에서 학생의 아이디어를 시제품과 제품으로 만드는 역량도 키우나요?",
+      "department": "융합기술공학과",
+      "page": null,
+      "id_prefix": "intro-",
+      "terms": [
+        "시제품"
+      ]
+    },
+    {
+      "question": "2026학년도 자동차·기계공학과 기계공학개론은 몇 학점인가요?",
+      "department": "자동차·기계공학과",
+      "page": 131,
+      "id_prefix": null,
+      "terms": [
+        "기계공학개론",
+        "3학점",
+        "2학년 1학기"
+      ]
+    },
+    {
+      "question": "자동차공학개론은 몇 학년 몇 학기에 배워요?",
+      "department": "자동차·기계공학과",
+      "page": 131,
+      "id_prefix": null,
+      "terms": [
+        "자동차공학개론",
+        "2학년 2학기"
+      ]
+    },
+    {
+      "question": "신소재공학입문의 학점과 이수구분은 무엇인가요?",
+      "department": "신소재반도체공학과",
+      "page": 133,
+      "id_prefix": null,
+      "terms": [
+        "신소재공학입문",
+        "2학점",
+        "전공선택"
+      ]
+    },
+    {
+      "question": "신소재반도체공학과 2학년 2학기에 반도체를 처음 배우는 전공 과목은 무엇인가요?",
+      "department": "신소재반도체공학과",
+      "page": 133,
+      "id_prefix": null,
+      "terms": [
+        "반도체공학입문",
+        "2학년 2학기"
+      ]
+    },
+    {
+      "question": "컴퓨터공학과 알고리즘 과목은 언제 배우고 몇 학점을 받나요?",
+      "department": "컴퓨터공학과",
+      "page": 135,
+      "id_prefix": null,
+      "terms": [
+        "알고리즘",
+        "3학년 1학기",
+        "3학점"
+      ]
+    },
+    {
+      "question": "컴공 2학년 2학기 운영체제 학점 좀 알려줘.",
+      "department": "컴퓨터공학과",
+      "page": 135,
+      "id_prefix": null,
+      "terms": [
+        "운영체제",
+        "2학년 2학기",
+        "3학점"
+      ]
+    },
+    {
+      "question": "전기전자공학과 디지털논리회로는 2학년에 듣는 과목인가요?",
+      "department": "전기전자공학과",
+      "page": 137,
+      "id_prefix": null,
+      "terms": [
+        "디지털논리회로",
+        "2학년 2학기",
+        "3학점"
+      ]
+    },
+    {
+      "question": "전기전자세미나의 학기와 학점은?",
+      "department": "전기전자공학과",
+      "page": 137,
+      "id_prefix": null,
+      "terms": [
+        "전기전자세미나",
+        "4학년 2학기",
+        "2학점"
+      ]
+    },
+    {
+      "question": "융합기술공학과 메이커스랩 실습이 전공필수인가요?",
+      "department": "융합기술공학과",
+      "page": 139,
+      "id_prefix": null,
+      "terms": [
+        "메이커스랩 실습",
+        "전공필수",
+        "3학점"
+      ]
+    },
+    {
+      "question": "융합기술공학과 독서와 토론 과목은 몇 학점이고 언제 듣나요?",
+      "department": "융합기술공학과",
+      "page": 139,
+      "id_prefix": null,
+      "terms": [
+        "독서와 토론",
+        "2학점",
+        "2학년 2학기"
+      ]
+    },
+    {
+      "question": "컴퓨터공학부 22학번의 졸업 학점은 몇 점인가?",
+      "required": true,
+      "answer_terms": [
+        "125학점"
+      ],
+      "evidence": [
+        {
+          "department": "컴퓨터공학과",
+          "academic_year": 2022,
+          "id_prefix": "graduation-",
+          "terms": [
+            "125학점"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "컴퓨터공학부 운영체제 강의는 몇 학점이고 뭘 공부하나?",
+      "required": true,
+      "answer_terms": [
+        "3학점",
+        "실시간"
+      ],
+      "evidence": [
+        {
+          "department": "컴퓨터공학과",
+          "page": 135,
+          "id_prefix": "course-",
+          "terms": [
+            "운영체제",
+            "3학점"
+          ]
+        },
+        {
+          "department": "컴퓨터공학과",
+          "id_prefix": "description-",
+          "terms": [
+            "운영체제",
+            "타임쉐어링",
+            "실시간"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "22학번 컴퓨터공학부 운영체제의 과목코드와 학점은?",
+      "required": true,
+      "answer_terms": [
+        "56490",
+        "3학점"
+      ],
+      "evidence": [
+        {
+          "department": "컴퓨터공학과",
+          "academic_year": 2022,
+          "id_prefix": "historical-course-",
+          "terms": [
+            "운영체제",
+            "56490",
+            "3학점"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "22학번 컴퓨터공학부 공학적 글쓰기 대체과목은 무엇인가요?",
+      "required": true,
+      "answer_terms": [
+        "AI와 비판적 리터러시"
+      ],
+      "evidence": [
+        {
+          "department": "컴퓨터공학과",
+          "academic_year": 2022,
+          "id_prefix": "graduation-",
+          "terms": [
+            "공학적 글쓰기",
+            "AI와 비판적 리터러시"
+          ]
+        }
+      ]
+    },
+    {
+      "question": "컴퓨터공학과 학과 사무실은 어디에 있고 전화번호는?",
+      "department": "컴퓨터공학과",
+      "id_prefix": "campus-contact-",
+      "terms": [
+        "국제교육관 440-1호",
+        "051-999-5653"
+      ],
+      "required": true,
+      "answer_terms": [
+        "051-999-5653"
+      ]
+    },
+    {
+      "question": "전기전자공학과 과사 전화번호 알려줘.",
+      "department": "전기전자공학과",
+      "id_prefix": "campus-contact-",
+      "terms": [
+        "051-999-5635"
+      ],
+      "required": true,
+      "answer_terms": [
+        "051-999-5635"
+      ]
+    },
+    {
+      "question": "공학관 건물에는 어떤 시설이 있나요?",
+      "department": null,
+      "id_prefix": "campus-building-",
+      "terms": [
+        "산학협력단",
+        "실습실"
+      ],
+      "required": true,
+      "answer_terms": [
+        "실습실"
+      ]
+    },
+    {
+      "question": "신소재반도체공학과에서 안내하는 관련 자격증에 금속재료기사가 있나요?",
+      "department": "신소재반도체공학과",
+      "id_prefix": "campus-info-",
+      "terms": [
+        "금속재료기사"
+      ],
+      "required": true,
+      "answer_terms": [
+        "금속재료기사"
+      ]
+    }
+  ],
+  "unanswerable": [
+    "2027학년도 컴퓨터공학과 알고리즘은 몇 학점인가요?",
+    "신라대학교 간호학과의 전공 실습 과목은 무엇인가요?",
+    "컴퓨터공학과 알고리즘 과목의 이번 주 수업 강의실은 어디인가요?",
+    "신라대학교 중앙도서관 열람실은 일요일에 몇 시에 닫나요?"
+  ]
+}

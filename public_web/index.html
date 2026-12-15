@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>신라대학교 자료 안내</title>
+  <link rel="icon" href="/mark.png">
+  <link rel="preload" href="/nanum.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/public.css">
+  <script src="/public.js" type="module"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="school" href="/" aria-label="신라대학교 자료 안내 홈">
+        <img src="/mark.png" width="31" height="30" alt="">
+        <span>신라대학교</span>
+      </a>
+      <nav aria-label="계정" class="account">
+        <div id="guest-actions" class="actions" hidden>
+          <button class="quiet" type="button" id="login">로그인</button>
+          <button type="button" id="signup">가입 신청</button>
+        </div>
+        <div id="member-actions" class="actions" hidden>
+          <span class="username" id="account-name"></span>
+          <button class="quiet" type="button" id="logout">로그아웃</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main class="page">
+    <header class="intro">
+      <h1>신라대학교 자료 안내</h1>
+      <p id="quota" class="quota" aria-live="polite" hidden></p>
+    </header>
+    <div id="thread" class="thread" aria-label="질문과 답변"></div>
+    <form id="question-form" class="question-form">
+      <div class="composer">
+        <textarea id="question" name="question" aria-label="질문" placeholder="학교생활에 대해 질문하세요" maxlength="1000" rows="2" required></textarea>
+        <button type="submit" class="primary" id="send" disabled>보내기</button>
+      </div>
+      <p class="notice" id="guest-notice" hidden>비회원 이용 횟수는 IP와 브라우저 지문으로 확인합니다.</p>
+      <p class="status" id="question-status" role="status" hidden></p>
+    </form>
+  </main>
+  <dialog id="auth-dialog" aria-labelledby="auth-title">
+    <div class="dialog-body">
+      <header class="dialog-head">
+        <h2 id="auth-title"></h2>
+        <button class="quiet" type="button" id="auth-close">닫기</button>
+      </header>
+      <form id="auth-form" class="auth-form">
+        <label for="username">아이디</label>
+        <input id="username" name="username" type="text" autocomplete="username" autocapitalize="none"
+               spellcheck="false" minlength="3" maxlength="32" pattern="[a-zA-Z0-9][a-zA-Z0-9._\-]{2,31}" required>
+        <p id="username-hint" class="notice" hidden>영문, 숫자, 마침표, 밑줄, 하이픈으로 3~32자</p>
+        <label for="password">비밀번호</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" maxlength="128" required>
+        <p id="password-hint" class="notice" hidden>12~128자</p>
+        <p id="approval-notice" class="notice" hidden>관리자 승인 후 로그인할 수 있습니다.</p>
+        <p id="auth-status" class="status" role="status" hidden></p>
+        <div class="auth-actions">
+          <button class="quiet" type="button" id="auth-switch"></button>
+          <button class="primary" type="submit" id="auth-submit"></button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+</body>
+</html>

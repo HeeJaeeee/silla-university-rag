@@ -1,0 +1,76 @@
+{
+  "2021": {
+    "post": 16983,
+    "published": "2021-03-19",
+    "sha256": "3a33ac9e2838fb54b48c1698096f61d1ac30a69ba04dbd47cc5d9b54ae9f78f8",
+    "page": 31,
+    "programs": {
+      "MA": {"department": "자동차·기계공학과"},
+      "HF": {"department": "컴퓨터공학과", "shared_credits_from": "MA"},
+      "MB": {"department": "전기전자공학과", "shared_credits_from": "MA"},
+      "MC": {"department": "자동차·기계공학과", "shared_credits_from": "MA"}
+    }
+  },
+  "2022": {
+    "post": 19387,
+    "published": "2022-02-16",
+    "sha256": "6d6c566549675710fe3cb2efbf59acf58fbdd4b734c51053973db96a0d96c737",
+    "page": 29,
+    "programs": {
+      "DD": {"department": "자동차·기계공학과", "required_major": 27},
+      "BC": {"department": "신소재반도체공학과", "required_major": 15},
+      "HF": {"department": "컴퓨터공학과", "name": "컴퓨터공학부", "required_major": 27},
+      "DP": {"department": "전기전자공학과", "required_major": 27}
+    }
+  },
+  "2023": {
+    "post": 21520,
+    "published": "2023-01-31",
+    "sha256": "f004d39a1ace38979553591447a8bde3c2a20eceef70c9c00c12525ecbbcfc2b",
+    "page": 30,
+    "programs": {
+      "DD": {"department": "자동차·기계공학과", "required_major": 27},
+      "BC": {"department": "신소재반도체공학과", "required_major": 15},
+      "HF": {"department": "컴퓨터공학과", "required_major": 27},
+      "DP": {"department": "전기전자공학과", "required_major": 27}
+    }
+  },
+  "2024": {
+    "post": 23798,
+    "published": "2024-02-15",
+    "sha256": "f288b56ea6920c5f71fd6d243906d8a1029a291c87f18813714908edc0ad0036",
+    "page": 29,
+    "programs": {
+      "DD": {"department": "자동차·기계공학과", "name": "배터리·자동차공학부 자동차공학전공", "required_major": 15},
+      "BC": {"department": "신소재반도체공학과", "name": "배터리·자동차공학부 배터리전공", "required_major": 15},
+      "HF": {"department": "컴퓨터공학과", "name": "컴퓨터공학부", "codes": ["BK", "DQ"], "required_major": 15},
+      "DP": {"department": "전기전자공학과", "required_major": 15},
+      "CD": {"department": "자동차·기계공학과"}
+    }
+  },
+  "2025": {
+    "post": 25628,
+    "published": "2025-02-19",
+    "sha256": "d568dead27d43a766c9a4c06c058bb8774d2750c7394b16cec5a7f3f459e5fce",
+    "page": 24,
+    "programs": {
+      "CD": {"department": "자동차·기계공학과"},
+      "BR": {"department": "신소재반도체공학과"},
+      "BS": {"department": "컴퓨터공학과"},
+      "DM": {"department": "전기전자공학과"}
+    }
+  },
+  "2026": {
+    "post": 31311,
+    "published": "2026-10-29",
+    "sha256": "f1d8cf9e400a41206164061c3278fb9238c8883a9a664f8314a15278367cd200",
+    "page": 25,
+    "programs": {
+      "CD": {"department": "자동차·기계공학과"},
+      "BR": {"department": "신소재반도체공학과"},
+      "BS": {"department": "컴퓨터공학과"},
+      "DM": {"department": "전기전자공학과"},
+      "BU": {"department": "융합기술공학과"}
+    }
+  }
+}

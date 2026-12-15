@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>신라대학교 자료 안내</title>
+  <link rel="icon" href="/mark.png">
+  <link rel="preload" href="/nanum.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/desk.css">
+  <script src="/desk.js" defer></script>
+</head>
+<body>
+  <svg class="symbol-bank" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-sidebar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 5v14"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v10h14V9m-9 4h4"/></symbol>
+    <symbol id="i-bin" viewBox="0 0 24 24"><path d="M4 6h16M9 6V4h6v2M6 6l1 14h10l1-14M10 10v6m4-6v6"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m9 3-.8 2.1-2 .8L4 5.4 2 8.7l1.8 1.7v3.2L2 15.3l2 3.3 2.2-.5 2 .8L9 21h6l.8-2.1 2-.8 2.2.5 2-3.3-1.8-1.7v-3.2L22 8.7l-2-3.3-2.2.5-2-.8L15 3Z"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 15v5h16v-5"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 4H6a2 2 0 0 0-2 2v10"/></symbol>
+    <symbol id="i-retry" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-.8 6M20 4v6h-6"/></symbol>
+    <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="6" r="2"/><path d="M6 7v10m0-4c0-4 12 0 12-5"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="m14 5 5 5M4 20l4-.7L21 6l-4-4L4 15z"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M20 11H6m5-5-5 5 5 5"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M4 11h14m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="m8 4 8 0-1 5 4 5H5l4-5zm4 10v6"/></symbol>
+    <symbol id="i-temp" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" stroke-dasharray="3 3"/><path d="M12 8v4l2 2"/></symbol>
+  </svg>
+  <aside id="sidebar" aria-label="대화 탐색">
+    <div class="side-top">
+      <div class="brand"><img src="/mark.png" alt="" width="32" height="31"><span>신라대학교</span></div>
+      <button class="icon-button desktop-only" id="collapse-sidebar" aria-controls="sidebar" aria-label="사이드바 접기" title="사이드바 접기"><svg><use href="#i-sidebar"/></svg></button>
+      <button class="icon-button mobile-only" id="close-sidebar" aria-label="메뉴 닫기"><svg><use href="#i-close"/></svg></button>
+    </div>
+    <button class="new-chat" id="new-chat"><svg><use href="#i-plus"/></svg>새 대화</button>
+    <nav class="side-nav" aria-label="메뉴">
+      <button id="open-search"><svg><use href="#i-search"/></svg>대화 검색 <kbd>Ctrl K</kbd></button>
+      <button data-view="projects"><svg><use href="#i-folder"/></svg>프로젝트</button>
+      <button data-view="archive"><svg><use href="#i-box"/></svg>보관함</button>
+    </nav>
+    <div id="chat-list" aria-label="대화 목록"></div>
+    <footer class="side-footer">
+      <button id="open-settings"><svg><use href="#i-settings"/></svg>설정</button>
+      <button id="open-plan"><span id="account-name">내 계정</span><span class="plan-level">Max</span></button>
+    </footer>
+  </aside>
+  <button id="scrim" aria-label="메뉴 닫기" hidden></button>
+  <main class="workspace">
+    <header class="workbar">
+      <div class="work-title">
+        <button class="icon-button mobile-only" id="open-sidebar" aria-controls="sidebar" aria-expanded="false" aria-label="메뉴 열기"><svg><use href="#i-menu"/></svg></button>
+        <button class="icon-button desktop-only" id="expand-sidebar" aria-controls="sidebar" aria-label="사이드바 펼치기" title="사이드바 펼치기" hidden><svg><use href="#i-sidebar"/></svg></button>
+        <span class="work-name" id="work-name">새 대화</span>
+      </div>
+      <div class="work-actions">
+        <button class="icon-button" id="undo" aria-label="되돌리기" title="되돌리기" disabled><svg><use href="#i-left"/></svg></button>
+        <button class="icon-button" id="redo" aria-label="다시 실행" title="다시 실행" disabled><svg><use href="#i-right"/></svg></button>
+        <button class="icon-button" id="temporary" aria-label="임시 대화" title="임시 대화" aria-pressed="false"><svg><use href="#i-temp"/></svg></button>
+        <button class="export" id="export-chat" aria-label="내보내기" hidden><svg><use href="#i-out"/></svg><span>내보내기</span></button>
+      </div>
+    </header>
+    <div class="scroll-region" id="scroll-region">
+      <div class="room" id="room"></div>
+    </div>
+    <div class="composer-area" id="composer-area">
+      <form id="composer" class="composer">
+        <textarea id="prompt" aria-label="질문" placeholder="질문을 입력하세요" rows="1" maxlength="2000" required></textarea>
+        <button class="send" id="send" type="submit" aria-label="보내기"><svg><use href="#i-up"/></svg></button>
+      </form>
+    </div>
+  </main>
+  <div id="toast" role="status" hidden></div>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <header class="dialog-head"><h2 id="dialog-title"></h2><button id="close-dialog" aria-label="닫기" type="button" class="icon-button"><svg><use href="#i-close"/></svg></button></header>
+    <div id="dialog-body"></div>
+  </dialog>
+</body>
+</html>

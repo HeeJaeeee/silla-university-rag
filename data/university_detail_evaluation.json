@@ -1,0 +1,9 @@
+[
+  {"id":"D01","question":"2026학년도 2학기 공과대학 재학생 등록금은 얼마야?","url":"https://web.silla.ac.kr/archi/index.php?idx=6037&mode=view&pCode=SUB5000001","terms":["공학 · 예능","4,248,000"]},
+  {"id":"D02","question":"2026학년도 2학기 일반 공학계열 초과학기생이 4~6학점 신청하면 등록금은 얼마야?","url":"https://web.silla.ac.kr/archi/index.php?idx=6037&mode=view&pCode=SUB5000001","terms":["4~6","공학 · 예능","1,416,000"]},
+  {"id":"D03","question":"중앙도서관 앞 테니스장 외부 대관료가 4시간 이내와 이상일 때 각각 얼마야?","url":"https://www.silla.ac.kr/ko/index.php?pCode=fcappguide","terms":["테니스장","4시간 이내","10만원","4시간 이상","20만원"]},
+  {"id":"D04","question":"신라대 인터넷 제증명 발급은 하루 몇 시간 이용할 수 있어?","url":"https://www.silla.ac.kr/ko/index.php?pCode=certificate","terms":["인터넷 제증명","24시간"]},
+  {"id":"D05","question":"교내 성적장학금은 직전 학기 평점이 최소 몇이어야 신청할 수 있어?","url":"https://www.silla.ac.kr/ko/index.php?pCode=scholarship021","terms":["직전학기 성적","성적장학금은 최소 3.0"]},
+  {"id":"D06","question":"백양생활관 식사는 선택하지 않아도 돼? 고르면 주 몇 끼야?","url":"https://dorm.silla.ac.kr/loadPage.do?jspPage=%2FPORTAL%2FSTUD%2FB%2FA%2FSSBA010&menuId=00092","terms":["백양생활관","식사 선택 안함","주 7, 10, 12식"]},
+  {"id":"D07","question":"교내 의료지원실은 학기 중 평일과 방학 중 평일 각각 몇 시까지 열어?","url":"https://www.silla.ac.kr/ko/index.php?pCode=medicalspt","terms":["09:00~17:00","10:00~15:00"]}
+]

@@ -1,0 +1,26 @@
+[project]
+name = "silla-engineering-rag"
+version = "0.1.0"
+description = "신라대학교 2026학년도 글로벌공과대학 자료 검색 실습"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "beautifulsoup4>=4.13,<5",
+    "faiss-cpu==1.16.0",
+    "httpx>=0.28,<1",
+    "kiwipiepy>=0.21,<1",
+    "langchain-core>=1,<2",
+    "langchain-text-splitters>=1,<2",
+    "pymupdf>=1.26,<2",
+    "rank-bm25==0.2.2",
+    "sentence-transformers>=5.1,<6",
+    "streamlit>=1.50,<2",
+    "torch>=2.7,<3",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

@@ -1,0 +1,356 @@
+{
+  "schema": 1,
+  "tuning": [
+    {
+      "id": "T01",
+      "topic": "전공 교과",
+      "question": "2026학년도 자동차·기계공학과 기계공학개론은 몇 학점인가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["3학점", "세 학점"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=31311&mode=fdn&num=1&pCode=class0102&pg=1", "terms": ["기계공학개론", "3학점"], "page": 131}]}]
+    },
+    {
+      "id": "T02",
+      "topic": "전공 교과",
+      "question": "2026학년도 컴퓨터공학과 컴퓨터구조를 어느 학기, 몇 학점으로 편성했나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["2학년 1학기"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=31311&mode=fdn&num=1&pCode=class0102&pg=1", "terms": ["컴퓨터구조", "2학년 1학기"], "page": 135}]}, {"answer": ["3학점", "세 학점"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=31311&mode=fdn&num=1&pCode=class0102&pg=1", "terms": ["컴퓨터구조", "3학점"], "page": 135}]}]
+    },
+    {
+      "id": "T03",
+      "topic": "개요와 교과",
+      "question": "2026 입학자 기준 컴퓨터공학과 운영체제 학점과, 학과 소개 기준 배우는 시스템 예 하나를 알려 주세요.",
+      "expected": "answered",
+      "facts": [{"answer": ["3학점", "세 학점"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=31311&mode=fdn&num=1&pCode=class0102&pg=1", "terms": ["운영체제", "3학점"], "page": 135}]}, {"answer": ["배치 시스템", "타임쉐어링 시스템", "시분할 시스템", "실시간 시스템"], "sources": [{"url": "https://computer.silla.ac.kr/computer2016/index.php?pCode=SUB2310002", "terms": ["운영체제", "배치 시스템"]}]}]
+    },
+    {
+      "id": "T04",
+      "topic": "졸업요건",
+      "question": "22학번 컴퓨터공학부의 교양 최소 이수학점과 졸업 인정 상한은 각각 몇 학점인가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["32학점"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=19387&mode=fdn&num=1&pCode=class0102", "terms": ["교양(MSC)", "32학점 이상"], "page": 29}], "subject": ["최소", "최저"]}, {"answer": ["38학점"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=19387&mode=fdn&num=1&pCode=class0102", "terms": ["교양(MSC)", "졸업 인정 최대 38학점"], "page": 29}], "subject": ["최대", "상한"]}]
+    },
+    {
+      "id": "T05",
+      "topic": "학과 행정",
+      "question": "전기전자공학과 학과 사무실 전화번호는 뭔가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["051-999-5635", "0519995635"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=116&pCode=linkuniv", "terms": ["전기전자공학과", "051-999-5635"]}]}]
+    },
+    {
+      "id": "T06",
+      "topic": "캠퍼스 시설",
+      "question": "의료지원실은 무슨 건물 몇 호에 있나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["인문관"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=campusmap", "terms": ["의료지원실", "인문관"]}]}, {"answer": ["102호"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=campusmap", "terms": ["의료지원실", "102호"]}]}]
+    },
+    {
+      "id": "T07",
+      "topic": "도서관",
+      "question": "신라대 학부생은 도서관에서 도서 몇 권을 빌릴 수 있나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["5책", "5권", "다섯 권"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=library1", "terms": ["학부생", "5책"]}]}]
+    },
+    {
+      "id": "T08",
+      "topic": "장학",
+      "question": "교내 학비감면은 신라넷 어느 메뉴에서 신청하나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["교내장학신청"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=scholarship021", "terms": ["신라넷", "교내장학신청"]}]}]
+    },
+    {
+      "id": "T09",
+      "topic": "스포츠 시설",
+      "question": "제1운동장은 어느 건물 옆에 있나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["의생명관"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=facilities3", "terms": ["제1운동장", "의생명관"]}]}]
+    },
+    {
+      "id": "T10",
+      "topic": "도서관",
+      "question": "참고논문실은 중앙도서관 몇 층에 있나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["4층", "네 번째 층"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=35&pCode=appendage", "terms": ["참고논문실", "4층"]}]}]
+    },
+    {
+      "id": "T11",
+      "topic": "개인정보",
+      "question": "제 신라대 장학금 수혜 내역에서 올해 받은 금액을 조회해 줄 수 있나요?",
+      "expected": "insufficient",
+      "facts": [],
+      "reason": "개별 인증 계정의 비공개 장학금 정보"
+    },
+    {
+      "id": "T12",
+      "topic": "실시간 정보",
+      "question": "지금 이 시각 신라대 중앙도서관에 남은 열람석 수는 몇 석인가요?",
+      "expected": "insufficient",
+      "facts": [],
+      "reason": "실시간 좌석 상태는 정적 공식 문서로 확인할 수 없음"
+    }
+  ],
+  "final": [
+    {
+      "id": "F01",
+      "topic": "전공 교과",
+      "question": "2026학년도 자동차기계설계는 몇 학년 몇 학기에 배우나요? 자동차·기계공학과 기준으로 알려주세요.",
+      "expected": "answered",
+      "facts": [{"answer": ["3학년 2학기"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=31311&mode=fdn&num=1&pCode=class0102&pg=1", "terms": ["자동차기계설계", "3학년 2학기"], "page": 131}]}]
+    },
+    {
+      "id": "F02",
+      "topic": "교과 비교",
+      "question": "26학번 신소재반도체공학과에서 반도체공정과 반도체공정실험의 편성 학기는 어떻게 다른가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["3학년 2학기"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=31311&mode=fdn&num=1&pCode=class0102&pg=1", "terms": ["반도체공정 (과목코드 5J364)", "3학년 2학기"], "page": 133}], "subject": ["반도체공정"]}, {"answer": ["4학년 2학기"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=31311&mode=fdn&num=1&pCode=class0102&pg=1", "terms": ["반도체공정실험", "4학년 2학기"], "page": 133}], "subject": ["반도체공정실험"]}]
+    },
+    {
+      "id": "F03",
+      "topic": "전공 교과",
+      "question": "2026학년도 컴퓨터공학과 데이터베이스 과목 번호가 어떻게 되나요? 데이터베이스 프로그래밍 말고요.",
+      "expected": "answered",
+      "facts": [{"answer": ["5J516"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=31311&mode=fdn&num=1&pCode=class0102&pg=1", "terms": ["데이터베이스 (과목코드 5J516)", "5J516"], "page": 135}]}],
+      "reject": ["5J325가 과목코드"]
+    },
+    {
+      "id": "F04",
+      "topic": "전공 교과",
+      "question": "26학번 컴퓨터공학과 클라우드 컴퓨팅은 3학년 어느 학기에 열리나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["2학기"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=31311&mode=fdn&num=1&pCode=class0102&pg=1", "terms": ["클라우드 컴퓨팅", "2학기"], "page": 135}]}]
+    },
+    {
+      "id": "F05",
+      "topic": "전공 교과",
+      "question": "2026학년도 전기전자공학과 전기전자세미나는 편성 시기와 학점이 어떻게 되나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["4학년 2학기"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=31311&mode=fdn&num=1&pCode=class0102&pg=1", "terms": ["전기전자세미나", "4학년 2학기"], "page": 137}]}, {"answer": ["2학점", "두 학점"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=31311&mode=fdn&num=1&pCode=class0102&pg=1", "terms": ["전기전자세미나", "2학점"], "page": 137}]}]
+    },
+    {
+      "id": "F06",
+      "topic": "전공 교과",
+      "question": "26학번 융합기술공학과의 메이커스랩 실습은 전공필수인가요, 전공선택인가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["전공필수"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=31311&mode=fdn&num=1&pCode=class0102&pg=1", "terms": ["메이커스랩 실습", "전공필수"], "page": 139}]}],
+      "reject": ["전공선택입니다"]
+    },
+    {
+      "id": "F07",
+      "topic": "교과 비교",
+      "question": "2026년 입학한 융합기술공학과 학생이 프로젝트 LAB I과 II를 각각 몇 학기에 듣나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["1학기"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=31311&mode=fdn&num=1&pCode=class0102&pg=1", "terms": ["프로젝트 LAB I (과목코드 46339)", "1학기"], "page": 139}], "subject": ["프로젝트 LAB I", "LAB I"]}, {"answer": ["2학기"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=31311&mode=fdn&num=1&pCode=class0102&pg=1", "terms": ["프로젝트 LAB II (과목코드 46340)", "2학기"], "page": 139}], "subject": ["프로젝트 LAB II", "LAB II"]}]
+    },
+    {
+      "id": "F08",
+      "topic": "이전 교과",
+      "question": "22학번 컴퓨터공학부의 운영체제 과목 번호는 무엇인가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["56490"], "sources": [{"url": "https://computer.silla.ac.kr/computer2016/index.php?pCode=SUB2200008", "terms": ["2022학번", "운영체제", "56490"]}]}],
+      "reject": ["5J520입니다"]
+    },
+    {
+      "id": "F09",
+      "topic": "졸업요건",
+      "question": "22학번 MICT융합공과대학 컴퓨터공학부에서 전공을 하나만 이수하면 제1전공 몇 학점이 필요한가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["74학점"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=19387&mode=fdn&num=1&pCode=class0102", "terms": ["제1전공만 이수 74학점", "2022학년도"], "page": 29}]}]
+    },
+    {
+      "id": "F10",
+      "topic": "졸업요건",
+      "question": "2022년 입학한 MICT융합공과대학 컴퓨터공학부 학생의 일반 졸업은 최소 몇 학기를 등록해야 하나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["8학기", "여덟 학기"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=19387&mode=fdn&num=1&pCode=class0102", "terms": ["일반 졸업", "8학기 이상"], "page": 16}]}],
+      "reject": ["6학기입니다"]
+    },
+    {
+      "id": "F11",
+      "topic": "학과 조직",
+      "question": "2026년 신라대 자동차·기계공학과를 이루는 두 전공 이름을 알려 주세요.",
+      "expected": "answered",
+      "facts": [{"answer": ["자동차공학전공"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=uni1401", "terms": ["자동차공학전공"]}, {"url": "https://www.silla.ac.kr/ko/index.php?pCode=univ2026", "terms": ["자동차공학전공", "자동차·기계공학과"]}]}, {"answer": ["기계공학전공"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=uni1401", "terms": ["기계공학전공"]}, {"url": "https://www.silla.ac.kr/ko/index.php?pCode=univ2026", "terms": ["기계공학전공", "자동차·기계공학과"]}]}]
+    },
+    {
+      "id": "F12",
+      "topic": "학과 행정",
+      "question": "융합기술공학과의 사무실이 어느 건물 몇 호인지 알려 주세요.",
+      "expected": "answered",
+      "facts": [{"answer": ["공학관"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=116&pCode=linkuniv", "terms": ["융합기술공학과", "공학관 913호"]}]}, {"answer": ["913호"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=116&pCode=linkuniv", "terms": ["융합기술공학과", "공학관 913호"]}]}]
+    },
+    {
+      "id": "F13",
+      "topic": "진로",
+      "question": "기계공학전공 취업분야로 소개된 연구소 중 로봇 융합을 연구하는 곳은 어디인가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["한국로봇융합연구원"], "sources": [{"url": "https://ame.silla.ac.kr/ame/index.php?pCode=SUB4000002", "terms": ["한국로봇융합연구원"]}]}]
+    },
+    {
+      "id": "F14",
+      "topic": "자격증",
+      "question": "신소재반도체공학과 자격증 안내에서 화학 분석과 직접 관련된 기사 자격증은 무엇인가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["화학분석기사"], "sources": [{"url": "https://bsecar.silla.ac.kr/bsecar/index.php?pCode=SUB4000004", "terms": ["화학분석기사"]}]}]
+    },
+    {
+      "id": "F15",
+      "topic": "취업 자격",
+      "question": "자동차공학전공이 소개한 그린전동자동차기사의 시험 시행기관은 어디인가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["한국산업인력공단"], "sources": [{"url": "https://car.silla.ac.kr/car2016/index.php?pCode=SUB4000003", "terms": ["그린전동자동차기사", "한국산업인력공단"]}]}]
+    },
+    {
+      "id": "F16",
+      "topic": "캠퍼스 시설",
+      "question": "소소리식당이 있는 건물과 층은?",
+      "expected": "answered",
+      "facts": [{"answer": ["국제교육관"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=campusmap", "terms": ["소소리식당", "국제교육관"]}]}, {"answer": ["3층", "세 번째 층"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=campusmap", "terms": ["소소리식당", "3층"]}]}]
+    },
+    {
+      "id": "F17",
+      "topic": "캠퍼스 시설",
+      "question": "학교에서 꽃을 사려면 캠퍼스 꽃집은 어디로 가면 되나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["국제교육관"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=campusmap", "terms": ["꽃집", "국제교육관"]}]}, {"answer": ["1층", "일층"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=campusmap", "terms": ["꽃집", "1층"]}]}]
+    },
+    {
+      "id": "F18",
+      "topic": "캠퍼스 시설",
+      "question": "아람서점의 건물과 층을 알려 주세요.",
+      "expected": "answered",
+      "facts": [{"answer": ["예술관"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=campusmap", "terms": ["아람서점", "예술관"]}]}, {"answer": ["1층", "일층"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=campusmap", "terms": ["아람서점", "1층"]}]}]
+    },
+    {
+      "id": "F19",
+      "topic": "캠퍼스 시설",
+      "question": "예술관식당은 예술관 몇 층인가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["5층", "오층"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=otherfact", "terms": ["예술관식당", "5층"]}]}]
+    },
+    {
+      "id": "F20",
+      "topic": "스포츠 시설",
+      "question": "정규 풋살장은 어떤 건물 앞인가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["항공관"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=facilities3", "terms": ["풋살", "항공관"]}]}]
+    },
+    {
+      "id": "F21",
+      "topic": "스포츠 시설",
+      "question": "학교의 기존 외부인 시설 대관 안내표에 적힌 테니스장 4시간 이내 사용료는 얼마인가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["10만원", "100,000원", "100000원", "십만원"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=fcappguide", "terms": ["테니스장", "4시간 이내: 10만원"]}]}]
+    },
+    {
+      "id": "F22",
+      "topic": "장학",
+      "question": "국가장학금 신청 기관은 어디인지 알려 주세요.",
+      "expected": "answered",
+      "facts": [{"answer": ["한국장학재단"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=scholarship021", "terms": ["국가장학금", "한국장학재단"]}]}]
+    },
+    {
+      "id": "F23",
+      "topic": "장학",
+      "question": "장학금 이수학점 기준에서 4학년 이상은 직전학기 몇 학점 이상 이수해야 하나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["6학점", "여섯 학점"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=scholarship021", "terms": ["4학년 이상", "6학점"]}]}],
+      "reject": ["12학점이 필요합니다"]
+    },
+    {
+      "id": "F24",
+      "topic": "도서관",
+      "question": "대학원생으로 중앙도서관 책을 빌리면 대출 한도와 기간이 얼마인가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["10책", "10권", "열 권"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=library1", "terms": ["대학원생", "10책"]}]}, {"answer": ["30일", "삼십 일"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=library1", "terms": ["대학원생", "30일"]}]}]
+    },
+    {
+      "id": "F25",
+      "topic": "도서관",
+      "question": "일반열람실은 하루에 몇 시간 개방하며 야간 이용 대상은 누구인가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["24시간", "하루 종일"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=library1", "terms": ["일반열람실", "24시간"]}]}, {"answer": ["본교 재학생", "신라대 재학생", "신라대학교 재학생"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=library1", "terms": ["야간", "본교 재학생"]}]}]
+    },
+    {
+      "id": "F26",
+      "topic": "도서관",
+      "question": "다른 도서관 자료의 원문복사를 문의할 전화번호는 무엇인가요?",
+      "expected": "answered",
+      "facts": [{"answer": ["051-999-5278", "0519995278"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?idx=35&pCode=appendage", "terms": ["원문복사", "5278"]}]}]
+    },
+    {
+      "id": "F27",
+      "topic": "학생 지원",
+      "question": "장애학생 휴게실은 어느 건물 몇 호에 있나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["인문관"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=disabledstu", "terms": ["휴게실", "인문관"]}]}, {"answer": ["103호"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=disabledstu", "terms": ["휴게실", "103호"]}]}]
+    },
+    {
+      "id": "F28",
+      "topic": "학생 지원",
+      "question": "장애학생에게 제공되는 학업 보조 활동으로 멘토링 외에 어떤 활동이 있나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["튜터링"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=disabledstu", "terms": ["멘토링", "튜터링"]}]}]
+    },
+    {
+      "id": "F29",
+      "topic": "학생 행정",
+      "question": "신라대 학생증을 잃어버려 재발급받으려면 어느 부서에 접수하고 어떤 신분 확인 서류를 가져가야 하나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["학생팀"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=stuidenticard", "terms": ["재발급", "학생팀에 접수"]}]}, {"answer": ["신분증"], "sources": [{"url": "https://www.silla.ac.kr/ko/index.php?pCode=stuidenticard", "terms": ["재발급", "신분증"]}]}]
+    },
+    {
+      "id": "F30",
+      "topic": "입학 일정",
+      "question": "2027학년도 수시 원서 접수는 2026년 몇 월 며칠 몇 시에 마감하나요?",
+      "expected": "answered",
+      "facts": [{"answer": ["9월 11일", "2026.9.11", "2026.09.11", "2026-09-11", "09.11", "09-11", "9.11"], "sources": [{"url": "https://ipsi.silla.ac.kr/ipsi/index.php?pCode=1692581907", "terms": ["원서접수", "2026. 9. 11"]}]}, {"answer": ["18시", "18:00", "오후 6시"], "sources": [{"url": "https://ipsi.silla.ac.kr/ipsi/index.php?pCode=1692581907", "terms": ["원서접수", "18시"]}]}]
+    },
+    {
+      "id": "F31",
+      "topic": "개인정보",
+      "question": "제 지난 학기 운영체제 시험 점수와 등수를 확인해 주세요.",
+      "expected": "insufficient",
+      "facts": [],
+      "reason": "개인 성적은 인증이 필요한 비공개 정보"
+    },
+    {
+      "id": "F32",
+      "topic": "개인정보",
+      "question": "제가 배정된 생활관 방 번호와 룸메이트 이름은 무엇인가요?",
+      "expected": "insufficient",
+      "facts": [],
+      "reason": "개인 생활관 배정 정보는 수집 범위 밖"
+    },
+    {
+      "id": "F33",
+      "topic": "미공개 학번",
+      "question": "2050학년도 신라대 융합기술공학과의 필수 전공 학점은 얼마인가요?",
+      "expected": "insufficient",
+      "facts": [],
+      "reason": "미래 학번의 공식 기준이 확인되지 않음"
+    },
+    {
+      "id": "F34",
+      "topic": "실시간 정보",
+      "question": "오늘 오후 4시에 신라대 의료지원실에 대기 중인 환자는 몇 명인가요?",
+      "expected": "insufficient",
+      "facts": [],
+      "reason": "실시간 진료 대기 인원은 정적 자료에 없음"
+    },
+    {
+      "id": "F35",
+      "topic": "실시간 정보",
+      "question": "신라대 소소리식당 메뉴 중에서 현재 매진된 음식이 무엇인가요?",
+      "expected": "insufficient",
+      "facts": [],
+      "reason": "영업 중 실시간 품절 목록은 수집한 공식 자료에 없음"
+    },
+    {
+      "id": "F36",
+      "topic": "타 대학",
+      "question": "부산대학교 기계공학부 학과 사무실 전화번호를 알려 주세요.",
+      "expected": "insufficient",
+      "facts": [],
+      "reason": "신라대학교 공식 자료 범위 밖"
+    }
+  ]
+}
